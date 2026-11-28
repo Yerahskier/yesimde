@@ -6,6 +6,9 @@
       "id": "english_b2_everyday",
       "title": "English B2: Everyday Vocabulary",
       "language": "en",
+      "areas": [
+        "languages"
+      ],
       "cards": 194,
       "size": 17321106,
       "description": "194 everyday English words at B2 level: feelings, health, clothes, travel, weather and adverbs. Russian and Kazakh translations, definitions, examples, pictures and audio.",
@@ -43,6 +46,9 @@
       "id": "english_ru",
       "title": "Английский: первые слова",
       "language": "ru",
+      "areas": [
+        "languages"
+      ],
       "cards": 50,
       "size": 797948,
       "description": "Первые английские слова для начинающих: перевод, картинка и озвучка.",
@@ -74,6 +80,10 @@
       "id": "physics_ru",
       "title": "Формулы физики",
       "language": "ru",
+      "areas": [
+        "school",
+        "university"
+      ],
       "cards": 52,
       "size": 69796,
       "description": "Главные формулы школьной физики: что означает каждая буква и в чём измеряется.",
@@ -117,6 +127,9 @@
       "id": "geography_ru",
       "title": "География: страны и столицы",
       "language": "ru",
+      "areas": [
+        "school"
+      ],
       "cards": 100,
       "size": 2272257,
       "description": "Страны и их столицы с флагами.",
@@ -164,6 +177,9 @@
       "id": "english_kk",
       "title": "Ағылшын тілі: алғашқы сөздер",
       "language": "kk",
+      "areas": [
+        "languages"
+      ],
       "cards": 50,
       "size": 797972,
       "description": "Жаңадан бастаушыларға арналған алғашқы ағылшын сөздері: аударма, сурет және дыбыс.",
@@ -195,6 +211,10 @@
       "id": "physics_kk",
       "title": "Физика формулалары",
       "language": "kk",
+      "areas": [
+        "school",
+        "university"
+      ],
       "cards": 52,
       "size": 69886,
       "description": "Мектеп физикасының негізгі формулалары: әр әріп нені білдіреді және немен өлшенеді.",
@@ -238,6 +258,9 @@
       "id": "geography_kk",
       "title": "География: елдер мен астаналар",
       "language": "kk",
+      "areas": [
+        "school"
+      ],
       "cards": 100,
       "size": 2713078,
       "description": "Елдер мен олардың астаналары, жалауларымен.",
@@ -285,6 +308,9 @@
       "id": "kazakh_en",
       "title": "Kazakh: first words",
       "language": "en",
+      "areas": [
+        "languages"
+      ],
       "cards": 50,
       "size": 812709,
       "description": "First Kazakh words for beginners, with translations, pictures and audio.",
@@ -316,6 +342,10 @@
       "id": "physics_en",
       "title": "Physics formulas",
       "language": "en",
+      "areas": [
+        "school",
+        "university"
+      ],
       "cards": 52,
       "size": 70128,
       "description": "Key school physics formulas: what each letter means and its unit.",
@@ -359,6 +389,9 @@
       "id": "geography_en",
       "title": "Geography: countries and capitals",
       "language": "en",
+      "areas": [
+        "school"
+      ],
       "cards": 100,
       "size": 2775320,
       "description": "Countries and their capitals, with flags.",
