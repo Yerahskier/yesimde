@@ -1,0 +1,76 @@
+{
+ "deck": "Primeros pasos",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Qué es Yesimde",
+   "definition": "«Esimde» significa «recuerdo» en kazajo. Son tarjetas con **repetición espaciada**: cada tarjeta vuelve justo cuando estás a punto de olvidarla. Así las palabras, los términos y las fórmulas se quedan mucho tiempo, y repasar lleva unos minutos al día.",
+   "examples": [
+    {
+     "text": "Lee este mazo en orden, como una guía breve."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Cómo se fijan los repasos",
+   "definition": "Detrás está el algoritmo **FSRS**. Después de cada tarjeta valoras lo fácil que fue recordarla. Una tarjeta olvidada vuelve en la misma sesión; una fácil se va días, semanas o meses hacia adelante. Cuanto mejor recuerdas, menos repasas. Las tarjetas nuevas llegan poco a poco cada día."
+  },
+  {
+   "id": "intro-03",
+   "word": "Mazos y carpetas",
+   "definition": "Dentro de un mazo, las tarjetas se ordenan en **carpetas de cualquier profundidad**: por ejemplo idioma, nivel, tema. Puedes estudiar el mazo entero o una sola carpeta. El mazo «Demo» muestra cómo se ve: ocho temas, cada uno en su carpeta."
+  },
+  {
+   "id": "intro-04",
+   "word": "Qué puede tener una tarjeta",
+   "definition": "Además del término y la definición: hasta **tres líneas con etiqueta**, ejemplos, **fotos, vídeo y sonido**, **fórmulas** y **huecos** en el texto. Tú decides qué va en cada cara."
+  },
+  {
+   "id": "intro-05",
+   "word": "Mazos listos",
+   "definition": "En **Mazos de la comunidad** hay mazos de otras personas. Los tuyos se pueden **importar** desde ZIP y Anki o crear en el editor."
+  },
+  {
+   "id": "intro-06",
+   "word": "Durante el estudio",
+   "definition": "Responde con los botones de valoración o **deslizando**: «Lo sé», «Después», «A difíciles». Una respuesta equivocada se puede **deshacer**. Las tarjetas difíciles llevan una **estrella**, y una errata se corrige sin salir de la sesión."
+  },
+  {
+   "id": "intro-07",
+   "word": "Llamas y objetivo diario",
+   "definition": "Fija un **objetivo diario**: cuántas tarjetas hacer al día. Cúmplelo y se enciende una **llama**; los días seguidos forman una racha. «Estadísticas» muestra cuántas tarjetas has aprendido, tu precisión, un año de actividad y los próximos repasos."
+  },
+  {
+   "id": "intro-08",
+   "word": "Notificaciones",
+   "definition": "A la hora que elijas llega una **palabra difícil**: una que olvidaste más de una vez o marcaste con estrella. Responde «La recuerdo» o «No la recuerdo» **desde la barra de notificaciones**, sin abrir la app. Si aún no cumpliste el objetivo diario, también llega un recordatorio."
+  },
+  {
+   "id": "intro-09",
+   "word": "A tu gusto",
+   "definition": "La interfaz está en **19 idiomas**. Hay dos estilos, «Pegatina» y «Cuaderno», un tema claro y un **tema oscuro**, y un color de acento a elegir. Si el movimiento en pantalla te cansa, activa «Menos animaciones»."
+  },
+  {
+   "id": "intro-10",
+   "word": "Tus datos",
+   "definition": "Todo se guarda **en tu teléfono** y para estudiar no hace falta internet. **Sin analíticas**: la app no te rastrea. Una **copia de seguridad** guarda mazos, archivos, progreso y ajustes en un solo archivo, así es fácil pasar a un teléfono nuevo.",
+   "examples": [
+    {
+     "text": "¿Ya lo leíste? Puedes eliminar este mazo."
+    }
+   ]
+  }
+ ]
+}

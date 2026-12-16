@@ -1,0 +1,76 @@
+{
+ "deck": "Làm quen",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Yesimde là gì",
+   "definition": "“Esimde” trong tiếng Kazakh nghĩa là “tôi nhớ”. Đây là thẻ ghi nhớ với **lặp lại ngắt quãng**: mỗi thẻ quay lại đúng lúc bạn sắp quên nó. Nhờ vậy từ, thuật ngữ và công thức được nhớ lâu, còn ôn tập chỉ mất vài phút mỗi ngày.",
+   "examples": [
+    {
+     "text": "Hãy đọc bộ thẻ này theo thứ tự, như một hướng dẫn ngắn."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Lịch ôn được tính thế nào",
+   "definition": "Phía sau là thuật toán **FSRS**. Sau mỗi thẻ, bạn đánh giá mình nhớ dễ đến mức nào. Thẻ bị quên quay lại ngay trong buổi học, thẻ dễ lùi sang vài ngày, vài tuần hoặc vài tháng sau. Nhớ càng tốt thì ôn càng ít. Thẻ mới đến từng chút mỗi ngày."
+  },
+  {
+   "id": "intro-03",
+   "word": "Bộ thẻ và thư mục",
+   "definition": "Trong một bộ thẻ, các thẻ được xếp vào **thư mục sâu bao nhiêu cũng được**: ví dụ ngôn ngữ, cấp độ, chủ đề. Bạn có thể học cả bộ hoặc chỉ một thư mục. Bộ “Demo” cho thấy trông thế nào: tám chủ đề, mỗi chủ đề một thư mục."
+  },
+  {
+   "id": "intro-04",
+   "word": "Một thẻ có thể chứa gì",
+   "definition": "Ngoài thuật ngữ và định nghĩa: tới **ba dòng có nhãn**, ví dụ, **ảnh, video và âm thanh**, **công thức** và **chỗ trống** trong văn bản. Bạn tự quyết định mặt trước và mặt sau."
+  },
+  {
+   "id": "intro-05",
+   "word": "Bộ thẻ có sẵn",
+   "definition": "Trong **Bộ thẻ cộng đồng** có các bộ thẻ của người khác. Bộ thẻ của bạn có thể **nhập** từ ZIP và Anki hoặc tự tạo trong trình soạn thảo."
+  },
+  {
+   "id": "intro-06",
+   "word": "Trong lúc học",
+   "definition": "Trả lời bằng các nút đánh giá hoặc bằng **vuốt**: “Đã biết”, “Để sau”, “Vào thẻ khó”. Câu trả lời nhầm có thể **hoàn tác**. Thẻ khó được gắn **ngôi sao**, còn lỗi chính tả có thể sửa ngay mà không rời buổi học."
+  },
+  {
+   "id": "intro-07",
+   "word": "Ngọn lửa và mục tiêu ngày",
+   "definition": "Đặt **mục tiêu ngày**: mỗi ngày học bao nhiêu thẻ. Hoàn thành thì một **ngọn lửa** bừng sáng, các ngày liên tiếp tạo thành chuỗi. “Thống kê” cho biết bạn đã thuộc bao nhiêu thẻ, độ chính xác, hoạt động cả năm và các lượt ôn sắp tới."
+  },
+  {
+   "id": "intro-08",
+   "word": "Thông báo",
+   "definition": "Vào giờ bạn chọn sẽ có một **từ khó**: từ đã quên nhiều lần hoặc được gắn sao. Trả lời “Nhớ” hoặc “Quên” **ngay trên thanh thông báo**, không cần mở ứng dụng. Nếu chưa đạt mục tiêu ngày, bạn cũng sẽ nhận lời nhắc."
+  },
+  {
+   "id": "intro-09",
+   "word": "Theo ý bạn",
+   "definition": "Giao diện có **19 ngôn ngữ**. Có hai phong cách, “Nhãn dán” và “Vở”, giao diện sáng và **giao diện tối**, cùng màu nhấn tùy chọn. Nếu chuyển động trên màn hình làm bạn mệt, hãy bật “Giảm hiệu ứng”."
+  },
+  {
+   "id": "intro-10",
+   "word": "Dữ liệu của bạn",
+   "definition": "Mọi thứ được lưu **trên điện thoại của bạn**, học không cần internet. **Không có phân tích**: ứng dụng không theo dõi bạn. **Bản sao lưu** giữ bộ thẻ, tệp, tiến độ và cài đặt trong một tệp, nhờ đó chuyển sang điện thoại mới rất dễ.",
+   "examples": [
+    {
+     "text": "Đọc xong rồi? Bạn có thể xóa bộ thẻ này."
+    }
+   ]
+  }
+ ]
+}

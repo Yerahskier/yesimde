@@ -1,0 +1,76 @@
+{
+ "deck": "Erste Schritte",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Was ist Yesimde",
+   "definition": "„Esimde“ heißt auf Kasachisch „ich erinnere mich“. Das sind Lernkarten mit **verteilter Wiederholung**: Jede Karte kommt genau dann zurück, wenn du sie fast vergessen hast. So bleiben Wörter, Begriffe und Formeln lange im Kopf, und Wiederholen dauert nur ein paar Minuten am Tag.",
+   "examples": [
+    {
+     "text": "Lies diesen Stapel der Reihe nach, wie eine kurze Anleitung."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Wie Termine entstehen",
+   "definition": "Dahinter steckt der Algorithmus **FSRS**. Nach jeder Karte bewertest du, wie leicht du dich erinnert hast. Eine vergessene Karte kommt in derselben Sitzung wieder, eine leichte rückt Tage, Wochen oder Monate nach vorn. Je besser du dich erinnerst, desto seltener wiederholst du. Neue Karten kommen jeden Tag in kleinen Portionen."
+  },
+  {
+   "id": "intro-03",
+   "word": "Stapel und Ordner",
+   "definition": "Innerhalb eines Stapels liegen die Karten in **Ordnern beliebiger Tiefe**: zum Beispiel Sprache, Niveau, Thema. Du kannst den ganzen Stapel oder einen einzelnen Ordner lernen. Wie das aussieht, zeigt der Stapel „Demo“: acht Themen, jedes in einem eigenen Ordner."
+  },
+  {
+   "id": "intro-04",
+   "word": "Was auf einer Karte stehen kann",
+   "definition": "Neben Begriff und Definition: bis zu **drei beschriftete Zeilen**, Beispiele, **Fotos, Videos und Ton**, **Formeln** und **Lücken** im Text. Was vorn und was hinten steht, entscheidest du."
+  },
+  {
+   "id": "intro-05",
+   "word": "Fertige Stapel",
+   "definition": "Unter **Community-Stapel** findest du Stapel von anderen Leuten. Eigene kannst du aus ZIP und Anki **importieren** oder im Editor anlegen."
+  },
+  {
+   "id": "intro-06",
+   "word": "Beim Lernen",
+   "definition": "Antworte mit den Bewertungstasten oder per **Wischen**: „Kann ich“, „Später“, „Als schwer“. Eine falsche Antwort lässt sich **rückgängig machen**. Schwere Karten bekommen einen **Stern**, und einen Tippfehler korrigierst du, ohne die Sitzung zu verlassen."
+  },
+  {
+   "id": "intro-07",
+   "word": "Flammen und Tagesziel",
+   "definition": "Lege ein **Tagesziel** fest: wie viele Karten du pro Tag schaffen willst. Erreicht, und eine **Flamme** leuchtet auf; Tage am Stück ergeben eine Serie. „Statistik“ zeigt, wie viele Karten du gelernt hast, deine Trefferquote, ein Jahr Aktivität und kommende Wiederholungen."
+  },
+  {
+   "id": "intro-08",
+   "word": "Benachrichtigungen",
+   "definition": "Zur gewählten Zeit kommt ein **schweres Wort**: eines, das du mehrmals vergessen oder markiert hast. Antworte mit „Weiß ich“ oder „Vergessen“ **direkt aus der Benachrichtigungsleiste**, ohne die App zu öffnen. Ist das Tagesziel noch offen, kommt auch eine Erinnerung."
+  },
+  {
+   "id": "intro-09",
+   "word": "Ganz nach deinem Geschmack",
+   "definition": "Die Oberfläche gibt es in **19 Sprachen**. Dazu zwei Stile, „Sticker“ und „Heft“, ein helles und ein **dunkles Design** und eine Akzentfarbe nach Wahl. Wenn dich Bewegung auf dem Bildschirm ermüdet, schalte „Weniger Animationen“ ein."
+  },
+  {
+   "id": "intro-10",
+   "word": "Deine Daten",
+   "definition": "Alles bleibt **auf deinem Handy**, zum Lernen brauchst du kein Internet. **Keine Analyse**: Die App verfolgt dich nicht. Eine **Sicherung** speichert Stapel, Dateien, Fortschritt und Einstellungen in einer Datei, so ist der Umzug aufs neue Handy leicht.",
+   "examples": [
+    {
+     "text": "Fertig gelesen? Diesen Stapel kannst du löschen."
+    }
+   ]
+  }
+ ]
+}

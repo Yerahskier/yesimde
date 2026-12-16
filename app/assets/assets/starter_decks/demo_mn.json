@@ -1,0 +1,490 @@
+{
+ "deck": "Демо: юу сурч болох вэ",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Физикийн томьёо",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Ньютоны хоёрдугаар хууль",
+     "lines": [
+      {
+       "label": "Томьёо",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: масс, a: хурдатгал"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Масс ба энерги",
+     "lines": [
+      {
+       "label": "Томьёо",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: масс, c: гэрлийн хурд"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Омын хууль",
+     "lines": [
+      {
+       "label": "Томьёо",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: хүчдэл, R: эсэргүүцэл"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Туг",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Казахстан",
+     "lines": [
+      {
+       "label": "Нийслэл",
+       "text": "Астана"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Япон",
+     "lines": [
+      {
+       "label": "Нийслэл",
+       "text": "Токио"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Бразил",
+     "lines": [
+      {
+       "label": "Нийслэл",
+       "text": "Бразилиа"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Нийслэл",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Франц",
+     "lines": [
+      {
+       "label": "Нийслэл",
+       "text": "Парис"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Канад",
+     "lines": [
+      {
+       "label": "Нийслэл",
+       "text": "Оттава"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Австрали",
+     "lines": [
+      {
+       "label": "Нийслэл",
+       "text": "Канберра"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Хэл",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Казах**"
+      },
+      {
+       "text": "Аппликейшн энэ үгийн нэрээр нэрлэгдсэн"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казахаар «есімде» гэдэг нь «санаж байна» гэсэн үг"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Англи**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казахаар «есімде» гэдэг нь «санаж байна» гэсэн үг"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Япон**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казахаар «есімде» гэдэг нь «санаж байна» гэсэн үг"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Түүх",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Хүн анх удаа сансарт ниссэн нь",
+     "lines": [
+      {
+       "label": "Огноо",
+       "text": "1961 оны 4-р сарын 12"
+      }
+     ],
+     "definition": "Юрий Гагарин «Восток-1» хөлгөөр Байконураас хөөрсөн."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Казахстаны тусгаар тогтнол",
+     "lines": [
+      {
+       "label": "Огноо",
+       "text": "1991 оны 12-р сарын 16"
+      }
+     ],
+     "definition": "Тусгаар тогтнолын өдөр бол үндэсний баяр."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Хүн анх удаа саран дээр буусан нь",
+     "lines": [
+      {
+       "label": "Огноо",
+       "text": "1969 оны 7-р сарын 20"
+      }
+     ],
+     "definition": "Нил Армстронг, Базз Олдрин, «Аполлон-11»."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Хими",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Ус",
+     "lines": [
+      {
+       "label": "Томьёо",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Устөрөгчийн хоёр атом, хүчилтөрөгчийн нэг атом."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Хоолны давс",
+     "lines": [
+      {
+       "label": "Томьёо",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Натрийн хлорид."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Төмөр",
+     "lines": [
+      {
+       "label": "Тэмдэг",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Үелэх системийн 26 дугаар элемент."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Математик",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Тойргийн талбай",
+     "lines": [
+      {
+       "label": "Томьёо",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: радиус"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Пифагорын теорем",
+     "lines": [
+      {
+       "label": "Томьёо",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: катет, c: гипотенуз"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Дискриминант",
+     "lines": [
+      {
+       "label": "Томьёо",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "ax² + bx + c = 0 тэгшитгэлийн хувьд"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Програмчлал",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Репозиторийг компьютерт хуулах"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Өөрчлөлтийг төслийн түүхэнд хадгалах"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Коммитуудыг сервер рүү илгээх"
+    }
+   ]
+  }
+ ]
+}

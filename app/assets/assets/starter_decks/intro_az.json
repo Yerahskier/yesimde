@@ -1,0 +1,76 @@
+{
+ "deck": "Tanışlıq",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Yesimde nədir",
+   "definition": "“Esimde” qazaxca “xatırlayıram” deməkdir. Bunlar **aralıqlı təkrar** ilə kartlardır: hər kart onu unutmaq üzrə olduğunuz anda geri qayıdır. Sözlər, terminlər və düsturlar uzun müddət yadda qalır, təkrara isə gündə bir neçə dəqiqə gedir.",
+   "examples": [
+    {
+     "text": "Bu dəsti qısa bələdçi kimi ardıcıl oxuya bilərsiniz."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Müddət necə seçilir",
+   "definition": "Əsasında **FSRS** alqoritmi dayanır. Hər kartdan sonra onu nə qədər asan xatırladığınızı qiymətləndirirsiniz. Unudulan kart eyni sessiyada qayıdır, asan kart isə günlər, həftələr və aylar irəli gedir. Nə qədər yaxşı xatırlasanız, təkrar o qədər seyrək olur. Yeni kartlar hər gün az-az gəlir."
+  },
+  {
+   "id": "intro-03",
+   "word": "Dəstlər və qovluqlar",
+   "definition": "Dəstin içində kartlar **istənilən dərinlikdə qovluqlara** bölünür: məsələn, dil, səviyyə, mövzu. Bütün dəsti və ya bir qovluğu öyrənmək olar. Bunun necə göründüyünü “Demo” dəsti göstərir: səkkiz mövzu, hər biri öz qovluğunda."
+  },
+  {
+   "id": "intro-04",
+   "word": "Kartda nələr ola bilər",
+   "definition": "Termin və tərifdən başqa: **üç imzalı sətirə** qədər, nümunələr, **foto, video və səs**, **düsturlar** və mətndə **boşluqlar**. Ön və arxa üzdə nəyin görünəcəyini özünüz seçirsiniz."
+  },
+  {
+   "id": "intro-05",
+   "word": "Hazır dəstlər",
+   "definition": "**“İcma dəstləri”** bölməsində başqa insanların dəstləri var. Öz dəstlərinizi ZIP və Anki-dən **idxal edə** və ya redaktorda yarada bilərsiniz."
+  },
+  {
+   "id": "intro-06",
+   "word": "Məşğələ zamanı",
+   "definition": "Qiymət düymələri ilə və ya **sürüşdürmə** ilə cavab vermək olar: “Bilirəm”, “Sonra”, “Çətinlərə”. Səhv cavabı **ləğv etmək** olar. Çətin kartlar **ulduzla** işarələnir, səhv yazını isə məşğələni dayandırmadan düzəltmək olar."
+  },
+  {
+   "id": "intro-07",
+   "word": "Alovlar və günün məqsədi",
+   "definition": "**Günün məqsədini** təyin edin: gündə neçə kart keçmək lazımdır. Yerinə yetirdiniz, **alov** yanır, ardıcıl günlər seriyaya toplanır. “Statistika” bölməsində neçə kart öyrənildiyi, cavab dəqiqliyi, il ərzində fəallıq və gələcək təkrarlar görünür."
+  },
+  {
+   "id": "intro-08",
+   "word": "Bildirişlər",
+   "definition": "Seçdiyiniz vaxtda bir **çətin söz** gəlir: bir neçə dəfə unudulan və ya ulduzla işarələnən. “Xatırlayıram” və ya “Xatırlamıram” cavabını **birbaşa bildiriş panelindən** vermək olar, tətbiqi açmadan. Günün məqsədi hələ yerinə yetirilməyibsə, xatırlatma da gəlir."
+  },
+  {
+   "id": "intro-09",
+   "word": "Özünüzə uyğun",
+   "definition": "İnterfeys **19 dildə**. İki tərtibat üslubu, “Stiker” və “Dəftər”, işıqlı və **qaranlıq mövzu**, seçimə görə vurğu rəngi. Ekrandakı hərəkət yorursa, “Daha az animasiya” rejimini açın."
+  },
+  {
+   "id": "intro-10",
+   "word": "Məlumatlarınız",
+   "definition": "Hər şey **telefonunuzda** saxlanılır, öyrənmək üçün internet lazım deyil. **Analitika yoxdur**: tətbiq sizi izləmir. **Ehtiyat nüsxə** dəstləri, faylları, irəliləyişi və ayarları bir faylda saxlayır, onunla yeni telefona keçmək asandır.",
+   "examples": [
+    {
+     "text": "Oxudunuz? Bu dəsti silə bilərsiniz."
+    }
+   ]
+  }
+ ]
+}

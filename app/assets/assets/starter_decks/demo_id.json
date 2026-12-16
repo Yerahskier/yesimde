@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: apa yang bisa dipelajari",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Rumus fisika",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Hukum kedua Newton",
+     "lines": [
+      {
+       "label": "Rumus",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: massa, a: percepatan"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Massa dan energi",
+     "lines": [
+      {
+       "label": "Rumus",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: massa, c: kecepatan cahaya"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Hukum Ohm",
+     "lines": [
+      {
+       "label": "Rumus",
+       "text": "$$I = \\frac{V}{R}$$"
+      }
+     ],
+     "definition": "V: tegangan, R: hambatan"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Bendera",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Kazakhstan",
+     "lines": [
+      {
+       "label": "Ibu kota",
+       "text": "Astana"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Jepang",
+     "lines": [
+      {
+       "label": "Ibu kota",
+       "text": "Tokyo"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Brasil",
+     "lines": [
+      {
+       "label": "Ibu kota",
+       "text": "Brasília"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Ibu kota",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Prancis",
+     "lines": [
+      {
+       "label": "Ibu kota",
+       "text": "Paris"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Kanada",
+     "lines": [
+      {
+       "label": "Ibu kota",
+       "text": "Ottawa"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Australia",
+     "lines": [
+      {
+       "label": "Ibu kota",
+       "text": "Canberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Bahasa",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Kazakh**"
+      },
+      {
+       "text": "Aplikasi ini dinamai dari kata ini"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Dalam bahasa Kazakh, «есімде» berarti “saya ingat”"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Inggris**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Dalam bahasa Kazakh, «есімде» berarti “saya ingat”"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Jepang**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Dalam bahasa Kazakh, «есімде» berarti “saya ingat”"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Sejarah",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Penerbangan manusia pertama ke luar angkasa",
+     "lines": [
+      {
+       "label": "Tanggal",
+       "text": "12 April 1961"
+      }
+     ],
+     "definition": "Yuri Gagarin dengan Vostok 1, diluncurkan dari Baikonur."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Kemerdekaan Kazakhstan",
+     "lines": [
+      {
+       "label": "Tanggal",
+       "text": "16 Desember 1991"
+      }
+     ],
+     "definition": "Hari Kemerdekaan adalah hari libur nasional."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Pendaratan pertama di Bulan",
+     "lines": [
+      {
+       "label": "Tanggal",
+       "text": "20 Juli 1969"
+      }
+     ],
+     "definition": "Neil Armstrong dan Buzz Aldrin, Apollo 11."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Kimia",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Air",
+     "lines": [
+      {
+       "label": "Rumus",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Dua atom hidrogen dan satu atom oksigen."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Garam dapur",
+     "lines": [
+      {
+       "label": "Rumus",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Natrium klorida."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Besi",
+     "lines": [
+      {
+       "label": "Simbol",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Unsur nomor 26 dalam tabel periodik."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Matematika",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Luas lingkaran",
+     "lines": [
+      {
+       "label": "Rumus",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: jari-jari"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Teorema Pythagoras",
+     "lines": [
+      {
+       "label": "Rumus",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: sisi siku-siku, c: sisi miring"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Diskriminan",
+     "lines": [
+      {
+       "label": "Rumus",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "Untuk persamaan ax² + bx + c = 0"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Pemrograman",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Menyalin repositori ke komputer"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Menyimpan perubahan ke riwayat proyek"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Mengirim commit ke server"
+    }
+   ]
+  }
+ ]
+}

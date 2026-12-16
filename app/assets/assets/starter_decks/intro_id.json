@@ -1,0 +1,76 @@
+{
+ "deck": "Perkenalan",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Apa itu Yesimde",
+   "definition": "“Esimde” dalam bahasa Kazakh berarti “saya ingat”. Ini adalah kartu dengan **pengulangan berjarak**: setiap kartu kembali tepat saat Anda hampir melupakannya. Kata, istilah, dan rumus jadi teringat lama, dan mengulang hanya butuh beberapa menit sehari.",
+   "examples": [
+    {
+     "text": "Baca dek ini secara berurutan, seperti panduan singkat."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Bagaimana jadwal ditentukan",
+   "definition": "Dasarnya adalah algoritma **FSRS**. Setelah setiap kartu, Anda menilai seberapa mudah Anda mengingatnya. Kartu yang terlupa kembali di sesi yang sama, kartu yang mudah bergeser beberapa hari, minggu, atau bulan ke depan. Makin baik ingatan Anda, makin jarang pengulangannya. Kartu baru datang sedikit demi sedikit setiap hari."
+  },
+  {
+   "id": "intro-03",
+   "word": "Dek dan folder",
+   "definition": "Di dalam dek, kartu disusun dalam **folder sedalam apa pun**: misalnya bahasa, tingkat, topik. Anda bisa belajar seluruh dek atau satu folder saja. Dek “Demo” menunjukkan tampilannya: delapan topik, masing-masing di foldernya sendiri."
+  },
+  {
+   "id": "intro-04",
+   "word": "Isi sebuah kartu",
+   "definition": "Selain istilah dan definisi: hingga **tiga baris berlabel**, contoh, **foto, video, dan suara**, **rumus**, serta **bagian rumpang** di teks. Anda yang menentukan isi depan dan belakang."
+  },
+  {
+   "id": "intro-05",
+   "word": "Dek siap pakai",
+   "definition": "**Dek komunitas** berisi dek buatan orang lain. Dek Anda sendiri bisa **diimpor** dari ZIP dan Anki, atau dibuat di editor."
+  },
+  {
+   "id": "intro-06",
+   "word": "Saat belajar",
+   "definition": "Jawab dengan tombol penilaian atau dengan **geseran**: “Sudah tahu”, “Nanti”, “Ke sulit”. Jawaban yang keliru bisa **dibatalkan**. Kartu sulit ditandai **bintang**, dan salah ketik bisa diperbaiki tanpa menghentikan sesi."
+  },
+  {
+   "id": "intro-07",
+   "word": "Api dan target harian",
+   "definition": "Tetapkan **target harian**: berapa kartu yang dikerjakan sehari. Tercapai, maka **api** menyala, dan hari berturut-turut menjadi rangkaian. “Statistik” menunjukkan berapa kartu yang sudah dipelajari, ketepatan jawaban, aktivitas setahun, dan perkiraan pengulangan."
+  },
+  {
+   "id": "intro-08",
+   "word": "Notifikasi",
+   "definition": "Pada waktu pilihan Anda, datang satu **kata sulit**: yang terlupa lebih dari sekali atau diberi bintang. Jawab “Ingat” atau “Lupa” **langsung dari panel notifikasi**, tanpa membuka aplikasi. Jika target harian belum tercapai, pengingat juga datang."
+  },
+  {
+   "id": "intro-09",
+   "word": "Sesuai selera",
+   "definition": "Antarmuka tersedia dalam **19 bahasa**. Ada dua gaya, “Stiker” dan “Buku tulis”, tema terang dan **tema gelap**, serta warna aksen pilihan Anda. Jika gerakan di layar melelahkan, aktifkan “Kurangi animasi”."
+  },
+  {
+   "id": "intro-10",
+   "word": "Data Anda",
+   "definition": "Semua disimpan **di ponsel Anda**, dan belajar tidak butuh internet. **Tanpa analitik**: aplikasi tidak melacak Anda. **Cadangan** menyimpan dek, file, kemajuan, dan pengaturan dalam satu file, sehingga pindah ke ponsel baru jadi mudah.",
+   "examples": [
+    {
+     "text": "Sudah dibaca? Dek ini boleh dihapus."
+    }
+   ]
+  }
+ ]
+}

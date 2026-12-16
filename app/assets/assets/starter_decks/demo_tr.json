@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: neler öğrenebilirsiniz",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Fizik formülleri",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Newton’un ikinci yasası",
+     "lines": [
+      {
+       "label": "Formül",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: kütle, a: ivme"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Kütle ve enerji",
+     "lines": [
+      {
+       "label": "Formül",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: kütle, c: ışık hızı"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Ohm yasası",
+     "lines": [
+      {
+       "label": "Formül",
+       "text": "$$I = \\frac{V}{R}$$"
+      }
+     ],
+     "definition": "V: gerilim, R: direnç"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Bayraklar",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Kazakistan",
+     "lines": [
+      {
+       "label": "Başkent",
+       "text": "Astana"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Japonya",
+     "lines": [
+      {
+       "label": "Başkent",
+       "text": "Tokyo"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Brezilya",
+     "lines": [
+      {
+       "label": "Başkent",
+       "text": "Brasilia"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Başkentler",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Fransa",
+     "lines": [
+      {
+       "label": "Başkent",
+       "text": "Paris"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Kanada",
+     "lines": [
+      {
+       "label": "Başkent",
+       "text": "Ottawa"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Avustralya",
+     "lines": [
+      {
+       "label": "Başkent",
+       "text": "Canberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Diller",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Kazakça**"
+      },
+      {
+       "text": "Uygulamanın adı bu kelimeden gelir"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Kazakçada «есімде» «hatırlıyorum» demektir"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**İngilizce**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Kazakçada «есімде» «hatırlıyorum» demektir"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Japonca**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Kazakçada «есімде» «hatırlıyorum» demektir"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Tarih",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "İnsanın uzaya ilk uçuşu",
+     "lines": [
+      {
+       "label": "Tarih",
+       "text": "12 Nisan 1961"
+      }
+     ],
+     "definition": "Yuri Gagarin, Vostok 1 ile Baykonur’dan fırlatıldı."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Kazakistan’ın bağımsızlığı",
+     "lines": [
+      {
+       "label": "Tarih",
+       "text": "16 Aralık 1991"
+      }
+     ],
+     "definition": "Bağımsızlık Günü ulusal bayramdır."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Ay’a ilk iniş",
+     "lines": [
+      {
+       "label": "Tarih",
+       "text": "20 Temmuz 1969"
+      }
+     ],
+     "definition": "Neil Armstrong ve Buzz Aldrin, Apollo 11."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Kimya",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Su",
+     "lines": [
+      {
+       "label": "Formül",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "İki hidrojen atomu ve bir oksijen atomu."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Sofra tuzu",
+     "lines": [
+      {
+       "label": "Formül",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Sodyum klorür."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Demir",
+     "lines": [
+      {
+       "label": "Sembol",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Periyodik tablodaki 26 numaralı element."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Matematik",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Dairenin alanı",
+     "lines": [
+      {
+       "label": "Formül",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: yarıçap"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Pisagor teoremi",
+     "lines": [
+      {
+       "label": "Formül",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: dik kenarlar, c: hipotenüs"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Diskriminant",
+     "lines": [
+      {
+       "label": "Formül",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "ax² + bx + c = 0 denklemi için"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Programlama",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Bir depoyu bilgisayara kopyalamak"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Değişiklikleri proje geçmişine kaydetmek"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Commit’leri sunucuya göndermek"
+    }
+   ]
+  }
+ ]
+}

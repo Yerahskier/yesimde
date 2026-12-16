@@ -1,0 +1,490 @@
+{
+ "deck": "Демо: что можно учить",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Формулы физики",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Второй закон Ньютона",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: масса, a: ускорение"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Связь массы и энергии",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: масса, c: скорость света"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Закон Ома для участка цепи",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: напряжение, R: сопротивление"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Флаги",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Казахстан",
+     "lines": [
+      {
+       "label": "Столица",
+       "text": "Астана"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Япония",
+     "lines": [
+      {
+       "label": "Столица",
+       "text": "Токио"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Бразилия",
+     "lines": [
+      {
+       "label": "Столица",
+       "text": "Бразилиа"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Столицы",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Франция",
+     "lines": [
+      {
+       "label": "Столица",
+       "text": "Париж"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Канада",
+     "lines": [
+      {
+       "label": "Столица",
+       "text": "Оттава"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Австралия",
+     "lines": [
+      {
+       "label": "Столица",
+       "text": "Канберра"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Языки",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Казахский**"
+      },
+      {
+       "text": "В честь этого слова названо приложение"
+      }
+     ],
+     "examples": [
+      {
+       "text": "По-казахски «есімде»: «я помню»"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Английский**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "По-казахски «есімде»: «я помню»"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Японский**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "По-казахски «есімде»: «я помню»"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "История",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Первый полёт человека в космос",
+     "lines": [
+      {
+       "label": "Дата",
+       "text": "12 апреля 1961 года"
+      }
+     ],
+     "definition": "Юрий Гагарин, корабль «Восток-1», старт с Байконура."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Независимость Казахстана",
+     "lines": [
+      {
+       "label": "Дата",
+       "text": "16 декабря 1991 года"
+      }
+     ],
+     "definition": "День Независимости, государственный праздник."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Первая высадка человека на Луну",
+     "lines": [
+      {
+       "label": "Дата",
+       "text": "20 июля 1969 года"
+      }
+     ],
+     "definition": "Нил Армстронг и Базз Олдрин, «Аполлон-11»."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Химия",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Вода",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Два атома водорода и один атом кислорода."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Поваренная соль",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Хлорид натрия."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Железо",
+     "lines": [
+      {
+       "label": "Символ",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Элемент № 26 в таблице Менделеева."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Математика",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Площадь круга",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: радиус"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Теорема Пифагора",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: катеты, c: гипотенуза"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Дискриминант",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "Для уравнения ax² + bx + c = 0"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Программирование",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Скопировать репозиторий на компьютер"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Сохранить изменения в истории проекта"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Отправить коммиты на сервер"
+    }
+   ]
+  }
+ ]
+}

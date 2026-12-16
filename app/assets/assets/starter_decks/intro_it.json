@@ -1,0 +1,76 @@
+{
+ "deck": "Primi passi",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Cos’è Yesimde",
+   "definition": "«Esimde» in kazako significa «ricordo». Sono flashcard con **ripetizione dilazionata**: ogni carta torna proprio quando stai per dimenticarla. Così parole, termini e formule restano a lungo, e ripassare richiede pochi minuti al giorno.",
+   "examples": [
+    {
+     "text": "Leggi questo mazzo in ordine, come una breve guida."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Come si fissano i ripassi",
+   "definition": "Alla base c’è l’algoritmo **FSRS**. Dopo ogni carta valuti quanto facilmente l’hai ricordata. Una carta dimenticata torna nella stessa sessione, una facile si sposta di giorni, settimane o mesi. Più ricordi bene, meno spesso ripassi. Le carte nuove arrivano un po’ alla volta ogni giorno."
+  },
+  {
+   "id": "intro-03",
+   "word": "Mazzi e cartelle",
+   "definition": "Dentro un mazzo le carte si dividono in **cartelle di qualsiasi profondità**: per esempio lingua, livello, argomento. Puoi studiare tutto il mazzo o una sola cartella. Il mazzo «Demo» mostra come appare: otto argomenti, ognuno nella sua cartella."
+  },
+  {
+   "id": "intro-04",
+   "word": "Cosa può avere una carta",
+   "definition": "Oltre a termine e definizione: fino a **tre righe con etichetta**, esempi, **foto, video e audio**, **formule** e **lacune** nel testo. Decidi tu cosa va sul fronte e cosa sul retro."
+  },
+  {
+   "id": "intro-05",
+   "word": "Mazzi pronti",
+   "definition": "In **Mazzi della comunità** ci sono mazzi creati da altre persone. I tuoi puoi **importarli** da ZIP e Anki o crearli nell’editor."
+  },
+  {
+   "id": "intro-06",
+   "word": "Durante lo studio",
+   "definition": "Rispondi con i pulsanti di valutazione o con uno **scorrimento**: «La so», «Più tardi», «Tra le difficili». Una risposta sbagliata si può **annullare**. Le carte difficili ricevono una **stella**, e un refuso si corregge senza uscire dalla sessione."
+  },
+  {
+   "id": "intro-07",
+   "word": "Fiamme e obiettivo del giorno",
+   "definition": "Imposta un **obiettivo del giorno**: quante carte fare al giorno. Raggiunto, si accende una **fiamma**; i giorni di fila formano una serie. «Statistiche» mostra quante carte hai imparato, la tua precisione, un anno di attività e i prossimi ripassi."
+  },
+  {
+   "id": "intro-08",
+   "word": "Notifiche",
+   "definition": "All’ora scelta arriva una **parola difficile**: dimenticata più volte o segnata con la stella. Rispondi «Ricordo» o «Non ricordo» **direttamente dalla tendina delle notifiche**, senza aprire l’app. Se l’obiettivo del giorno non è ancora raggiunto, arriva anche un promemoria."
+  },
+  {
+   "id": "intro-09",
+   "word": "Su misura per te",
+   "definition": "L’interfaccia è in **19 lingue**. Ci sono due stili, «Adesivo» e «Quaderno», un tema chiaro e un **tema scuro**, e un colore d’accento a scelta. Se il movimento sullo schermo ti stanca, attiva «Meno animazioni»."
+  },
+  {
+   "id": "intro-10",
+   "word": "I tuoi dati",
+   "definition": "Tutto resta **sul tuo telefono** e per studiare non serve internet. **Nessuna analisi**: l’app non ti traccia. Un **backup** salva mazzi, file, progressi e impostazioni in un unico file, così passare a un nuovo telefono è facile.",
+   "examples": [
+    {
+     "text": "Hai finito di leggere? Puoi eliminare questo mazzo."
+    }
+   ]
+  }
+ ]
+}

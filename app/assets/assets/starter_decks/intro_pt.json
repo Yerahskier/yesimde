@@ -1,0 +1,76 @@
+{
+ "deck": "Primeiros passos",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "O que é o Yesimde",
+   "definition": "“Esimde” significa “eu me lembro” em cazaque. São cartões com **repetição espaçada**: cada cartão volta bem quando você está prestes a esquecê-lo. Assim palavras, termos e fórmulas ficam por muito tempo, e revisar leva poucos minutos por dia.",
+   "examples": [
+    {
+     "text": "Leia este baralho em ordem, como um guia curto."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Como as revisões são marcadas",
+   "definition": "Por trás está o algoritmo **FSRS**. Depois de cada cartão, você avalia com que facilidade lembrou. Um cartão esquecido volta na mesma sessão; um fácil vai dias, semanas ou meses para frente. Quanto melhor você lembra, menos revisa. Cartões novos chegam aos poucos todos os dias."
+  },
+  {
+   "id": "intro-03",
+   "word": "Baralhos e pastas",
+   "definition": "Dentro de um baralho, os cartões ficam em **pastas de qualquer profundidade**: por exemplo idioma, nível, tema. Você pode estudar o baralho inteiro ou uma só pasta. O baralho “Demo” mostra como fica: oito temas, cada um na sua pasta."
+  },
+  {
+   "id": "intro-04",
+   "word": "O que um cartão pode ter",
+   "definition": "Além do termo e da definição: até **três linhas com rótulo**, exemplos, **fotos, vídeo e som**, **fórmulas** e **lacunas** no texto. Você decide o que fica na frente e no verso."
+  },
+  {
+   "id": "intro-05",
+   "word": "Baralhos prontos",
+   "definition": "Em **Baralhos da comunidade** há baralhos de outras pessoas. Os seus podem ser **importados** de ZIP e Anki ou criados no editor."
+  },
+  {
+   "id": "intro-06",
+   "word": "Durante o estudo",
+   "definition": "Responda com os botões de avaliação ou **deslizando**: “Já sei”, “Depois”, “Para difíceis”. Uma resposta errada pode ser **desfeita**. Cartões difíceis ganham uma **estrela**, e um erro de digitação se corrige sem sair da sessão."
+  },
+  {
+   "id": "intro-07",
+   "word": "Chamas e meta do dia",
+   "definition": "Defina uma **meta do dia**: quantos cartões fazer por dia. Cumpriu, e uma **chama** acende; dias seguidos formam uma sequência. “Estatísticas” mostra quantos cartões você aprendeu, sua precisão, um ano de atividade e as próximas revisões."
+  },
+  {
+   "id": "intro-08",
+   "word": "Notificações",
+   "definition": "No horário escolhido chega uma **palavra difícil**: esquecida mais de uma vez ou marcada com estrela. Responda “Lembro” ou “Esqueci” **direto da barra de notificações**, sem abrir o app. Se a meta do dia ainda não foi cumprida, chega também um lembrete."
+  },
+  {
+   "id": "intro-09",
+   "word": "Do seu jeito",
+   "definition": "A interface está em **19 idiomas**. Há dois estilos, “Adesivo” e “Caderno”, tema claro e **tema escuro**, e uma cor de destaque à escolha. Se o movimento na tela cansa você, ative “Menos animações”."
+  },
+  {
+   "id": "intro-10",
+   "word": "Seus dados",
+   "definition": "Tudo fica **no seu celular**, e para estudar não precisa de internet. **Sem análises**: o app não rastreia você. Um **backup** guarda baralhos, arquivos, progresso e configurações em um único arquivo, e assim trocar de celular é fácil.",
+   "examples": [
+    {
+     "text": "Terminou de ler? Você pode excluir este baralho."
+    }
+   ]
+  }
+ ]
+}

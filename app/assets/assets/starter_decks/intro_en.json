@@ -1,0 +1,76 @@
+{
+ "deck": "Getting started",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "What is Yesimde",
+   "definition": "“Esimde” means “I remember” in Kazakh. These are flashcards with **spaced repetition**: each card comes back just as you are about to forget it. Words, terms and formulas stay with you for a long time, and reviewing takes a few minutes a day.",
+   "examples": [
+    {
+     "text": "Read this deck in order, like a short guide."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "How reviews are scheduled",
+   "definition": "Under the hood is the **FSRS** algorithm. After each card you rate how easily you remembered it. A forgotten card returns in the same session, an easy one moves days, weeks or months ahead. The better you remember, the less often you review. New cards arrive a few at a time each day."
+  },
+  {
+   "id": "intro-03",
+   "word": "Decks and folders",
+   "definition": "Inside a deck, cards are sorted into **folders of any depth**: for example language, level, topic. You can study the whole deck or a single folder. The “Demo” deck shows how it looks: eight topics, each in its own folder."
+  },
+  {
+   "id": "intro-04",
+   "word": "What a card can hold",
+   "definition": "Besides a term and a definition: up to **three labelled lines**, examples, **photos, video and sound**, **formulas** and **gaps** in the text. You decide what goes on the front and what on the back."
+  },
+  {
+   "id": "intro-05",
+   "word": "Ready-made decks",
+   "definition": "**Community decks** has decks made by other people. You can **import** your own from ZIP or Anki, or make them in the editor."
+  },
+  {
+   "id": "intro-06",
+   "word": "During a session",
+   "definition": "Answer with the rating buttons or with **swipes**: “I know it”, “Later”, “Mark hard”. A wrong answer can be **undone**. Hard cards get a **star**, and a typo can be fixed right away, without leaving the session."
+  },
+  {
+   "id": "intro-07",
+   "word": "Flames and the daily goal",
+   "definition": "Set a **daily goal**: how many cards to go through each day. Meet it and a **flame** lights up; days in a row add up to a streak. “Statistics” shows how many cards you have learned, your accuracy, a year of activity and upcoming reviews."
+  },
+  {
+   "id": "intro-08",
+   "word": "Notifications",
+   "definition": "At the time you choose, one **hard word** arrives: one you forgot more than once or starred. Answer “Remember” or “Forgot” **right from the notification shade**, without opening the app. If the daily goal is not met yet, a reminder comes too."
+  },
+  {
+   "id": "intro-09",
+   "word": "Make it yours",
+   "definition": "The interface speaks **19 languages**. There are two styles, “Sticker” and “Notebook”, a light and a **dark theme**, and an accent colour of your choice. If motion on screen tires you, turn on “Reduce motion”."
+  },
+  {
+   "id": "intro-10",
+   "word": "Your data",
+   "definition": "Everything is kept **on your phone**, and studying needs no internet. There is **no analytics**: the app does not track you. A **backup** saves decks, files, progress and settings in one file, so moving to a new phone is easy.",
+   "examples": [
+    {
+     "text": "Finished reading? You can delete this deck."
+    }
+   ]
+  }
+ ]
+}

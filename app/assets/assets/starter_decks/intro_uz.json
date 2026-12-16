@@ -1,0 +1,76 @@
+{
+ "deck": "Tanishuv",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Yesimde nima",
+   "definition": "“Esimde” qozoqcha “eslayman” degani. Bular **oraliqli takrorlash** usulidagi kartochkalar: har bir kartochka uni unutay deb turganingizda qaytadi. Shunday qilib soʻzlar, atamalar va formulalar uzoq esda qoladi, takrorlashga esa kuniga bir necha daqiqa ketadi.",
+   "examples": [
+    {
+     "text": "Bu toʻplamni qisqa qoʻllanma kabi tartib bilan oʻqing."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Muddat qanday tanlanadi",
+   "definition": "Asosida **FSRS** algoritmi turadi. Har bir kartochkadan keyin uni qanchalik oson eslaganingizni baholaysiz. Unutilgan kartochka shu sessiyada qaytadi, osoni esa kunlar, haftalar va oylar oldinga ketadi. Qanchalik yaxshi eslasangiz, shunchalik kam takrorlaysiz. Yangi kartochkalar har kuni oz-ozdan keladi."
+  },
+  {
+   "id": "intro-03",
+   "word": "Toʻplamlar va jildlar",
+   "definition": "Toʻplam ichida kartochkalar **istalgan chuqurlikdagi jildlarga** ajratiladi: masalan, til, daraja, mavzu. Butun toʻplamni yoki bitta jildni oʻrganish mumkin. Bu qanday koʻrinishini “Demo” toʻplami koʻrsatadi: sakkiz mavzu, har biri oʻz jildida."
+  },
+  {
+   "id": "intro-04",
+   "word": "Kartochkada nimalar boʻladi",
+   "definition": "Atama va taʼrifdan tashqari: **uchtagacha nomli qator**, misollar, **foto, video va ovoz**, **formulalar** va matnda **boʻsh joylar**. Old va orqa tomonda nima boʻlishini oʻzingiz hal qilasiz."
+  },
+  {
+   "id": "intro-05",
+   "word": "Tayyor toʻplamlar",
+   "definition": "**“Hamjamiyat toʻplamlari”** boʻlimida boshqa odamlarning toʻplamlari bor. Oʻzingiznikini ZIP va Anki-dan **import qilish** yoki muharrirda yaratish mumkin."
+  },
+  {
+   "id": "intro-06",
+   "word": "Mashgʻulot paytida",
+   "definition": "Baholash tugmalari yoki **surish** bilan javob berish mumkin: “Bilaman”, “Keyinroq”, “Qiyinlarga”. Xato javobni **bekor qilish** mumkin. Qiyin kartochkalar **yulduzcha** bilan belgilanadi, xatoni esa mashgʻulotni toʻxtatmasdan tuzatish mumkin."
+  },
+  {
+   "id": "intro-07",
+   "word": "Olovlar va kun maqsadi",
+   "definition": "**Kun maqsadini** belgilang: kuniga nechta kartochka oʻtish kerak. Bajarsangiz, **olov** yonadi, ketma-ket kunlar seriyaga yigʻiladi. “Statistika” boʻlimida nechta kartochka oʻrganilgani, javoblar aniqligi, yillik faollik va kelgusi takrorlar koʻrinadi."
+  },
+  {
+   "id": "intro-08",
+   "word": "Bildirishnomalar",
+   "definition": "Tanlangan vaqtda bitta **qiyin soʻz** keladi: bir necha bor unutilgan yoki yulduzcha qoʻyilgan. “Eslayman” yoki “Eslamayman” deb **bildirishnomaning oʻzidan** javob berish mumkin, ilovani ochmasdan. Kun maqsadi hali bajarilmagan boʻlsa, eslatma ham keladi."
+  },
+  {
+   "id": "intro-09",
+   "word": "Oʻzingizga moslab",
+   "definition": "Interfeys **19 tilda**. Ikki bezak uslubi, “Stiker” va “Daftar”, yorugʻ va **qorongʻi mavzu**, tanlov boʻyicha urgʻu rangi. Ekrandagi harakat charchatsa, “Kamroq animatsiya”ni yoqing."
+  },
+  {
+   "id": "intro-10",
+   "word": "Maʼlumotlaringiz",
+   "definition": "Hammasi **telefoningizda** saqlanadi, oʻrganish uchun internet kerak emas. **Analitika yoʻq**: ilova sizni kuzatmaydi. **Zaxira nusxa** toʻplamlar, fayllar, natijalar va sozlamalarni bitta faylda saqlaydi, u bilan yangi telefonga oson oʻtasiz.",
+   "examples": [
+    {
+     "text": "Oʻqib chiqdingizmi? Bu toʻplamni oʻchirish mumkin."
+    }
+   ]
+  }
+ ]
+}

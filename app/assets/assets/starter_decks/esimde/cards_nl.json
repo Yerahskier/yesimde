@@ -1,0 +1,1274 @@
+{
+  "deck": "Есімде",
+  "version": 2,
+  "cards": [
+    {
+      "id": "esimde-kk",
+      "word": "Есімде",
+      "definition": "Esimde",
+      "lines": [
+        {
+          "text": "**Kazachs**"
+        },
+        {
+          "text": "De app is naar dit woord vernoemd"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-kz.webp",
+      "audio_word": "audio/esimde-kk.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.48,
+            "w": 0.8,
+            "h": 0.12
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.6,
+            "w": 0.8,
+            "h": 0.05
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.68,
+            "w": 0.84,
+            "h": 0.07
+          },
+          {
+            "block": "media1",
+            "x": 0.1,
+            "y": 0.79,
+            "w": 0.22,
+            "h": 0.15
+          },
+          {
+            "block": "line2",
+            "x": 0.36,
+            "y": 0.8,
+            "w": 0.56,
+            "h": 0.13
+          }
+        ]
+      },
+      "attachments": [
+        "images/logo.webp"
+      ]
+    },
+    {
+      "id": "esimde-en",
+      "word": "I remember",
+      "lines": [
+        {
+          "text": "**Engels**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-gb-us.webp",
+      "audio_word": "audio/esimde-en.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-es",
+      "word": "Me acuerdo",
+      "lines": [
+        {
+          "text": "**Spaans**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-es.webp",
+      "audio_word": "audio/esimde-es.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-fr",
+      "word": "Je me souviens",
+      "lines": [
+        {
+          "text": "**Frans**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-fr.webp",
+      "audio_word": "audio/esimde-fr.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-zh",
+      "word": "我记得",
+      "definition": "wǒ jìde",
+      "lines": [
+        {
+          "text": "**Chinees**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-cn.webp",
+      "audio_word": "audio/esimde-zh.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-pt",
+      "word": "Eu me lembro",
+      "lines": [
+        {
+          "text": "**Portugees**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-br.webp",
+      "audio_word": "audio/esimde-pt.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-hi",
+      "word": "मुझे याद है",
+      "definition": "mujhe yaad hai",
+      "lines": [
+        {
+          "text": "**Hindi**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-in.webp",
+      "audio_word": "audio/esimde-hi.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-ja",
+      "word": "覚えています",
+      "definition": "oboete imasu",
+      "lines": [
+        {
+          "text": "**Japans**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-jp.webp",
+      "audio_word": "audio/esimde-ja.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-it",
+      "word": "Mi ricordo",
+      "lines": [
+        {
+          "text": "**Italiaans**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-it.webp",
+      "audio_word": "audio/esimde-it.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-is",
+      "word": "Ég man",
+      "lines": [
+        {
+          "text": "**IJslands**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-is.webp",
+      "audio_word": "audio/esimde-is.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-uk",
+      "word": "Я пам'ятаю",
+      "definition": "Ya pamiataiu",
+      "lines": [
+        {
+          "text": "**Oekraïens**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-ua.webp",
+      "audio_word": "audio/esimde-uk.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-bn",
+      "word": "আমার মনে আছে",
+      "definition": "amar mone achhe",
+      "lines": [
+        {
+          "text": "**Bengaals**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-bd.webp",
+      "audio_word": "audio/esimde-bn.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-nl",
+      "word": "Ik herinner me",
+      "lines": [
+        {
+          "text": "**Nederlands**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-nl-be.webp",
+      "audio_word": "audio/esimde-nl.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-el",
+      "word": "Θυμάμαι",
+      "definition": "thymámai",
+      "lines": [
+        {
+          "text": "**Grieks**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-gr.webp",
+      "audio_word": "audio/esimde-el.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-sv",
+      "word": "Jag minns",
+      "lines": [
+        {
+          "text": "**Zweeds**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-se.webp",
+      "audio_word": "audio/esimde-sv.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-no",
+      "word": "Jeg husker",
+      "lines": [
+        {
+          "text": "**Noors**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-no.webp",
+      "audio_word": "audio/esimde-no.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-ne",
+      "word": "मलाई याद छ",
+      "definition": "malai yaad chha",
+      "lines": [
+        {
+          "text": "**Nepalees**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-np.webp",
+      "audio_word": "audio/esimde-ne.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-ca",
+      "word": "Me'n recordo",
+      "lines": [
+        {
+          "text": "**Catalaans**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-es-ct-ad.webp",
+      "audio_word": "audio/esimde-ca.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-et",
+      "word": "Ma mäletan",
+      "lines": [
+        {
+          "text": "**Estisch**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-ee.webp",
+      "audio_word": "audio/esimde-et.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-lv",
+      "word": "Es atceros",
+      "lines": [
+        {
+          "text": "**Lets**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-lv.webp",
+      "audio_word": "audio/esimde-lv.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "esimde-mr",
+      "word": "मला आठवतं",
+      "definition": "mala aathavta",
+      "lines": [
+        {
+          "text": "**Marathi**"
+        }
+      ],
+      "examples": [
+        {
+          "text": "In het Kazachs betekent ‘есімде’ ‘ik herinner me’"
+        }
+      ],
+      "image": "images/flag-in.webp",
+      "audio_word": "audio/esimde-mr.mp3",
+      "layout": {
+        "front": [
+          "term",
+          "definition"
+        ],
+        "back": [
+          {
+            "block": "image",
+            "x": 0.27,
+            "y": 0.05,
+            "w": 0.46,
+            "h": 0.22
+          },
+          {
+            "block": "line1",
+            "x": 0.05,
+            "y": 0.31,
+            "w": 0.9,
+            "h": 0.14
+          },
+          {
+            "block": "term",
+            "x": 0.1,
+            "y": 0.5,
+            "w": 0.8,
+            "h": 0.13
+          },
+          {
+            "block": "definition",
+            "x": 0.1,
+            "y": 0.63,
+            "w": 0.8,
+            "h": 0.06
+          },
+          {
+            "block": "examples",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.12
+          }
+        ]
+      }
+    }
+  ]
+}

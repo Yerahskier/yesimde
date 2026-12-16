@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: nələri öyrənmək olar",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Fizika düsturları",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Nyutonun ikinci qanunu",
+     "lines": [
+      {
+       "label": "Düstur",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: kütlə, a: təcil"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Kütlə və enerji",
+     "lines": [
+      {
+       "label": "Düstur",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: kütlə, c: işıq sürəti"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Dövrə hissəsi üçün Om qanunu",
+     "lines": [
+      {
+       "label": "Düstur",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: gərginlik, R: müqavimət"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Bayraqlar",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Qazaxıstan",
+     "lines": [
+      {
+       "label": "Paytaxt",
+       "text": "Astana"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Yaponiya",
+     "lines": [
+      {
+       "label": "Paytaxt",
+       "text": "Tokio"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Braziliya",
+     "lines": [
+      {
+       "label": "Paytaxt",
+       "text": "Braziliya"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Paytaxtlar",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Fransa",
+     "lines": [
+      {
+       "label": "Paytaxt",
+       "text": "Paris"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Kanada",
+     "lines": [
+      {
+       "label": "Paytaxt",
+       "text": "Ottava"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Avstraliya",
+     "lines": [
+      {
+       "label": "Paytaxt",
+       "text": "Kanberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Dillər",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Qazax**"
+      },
+      {
+       "text": "Tətbiq bu sözün şərəfinə adlandırılıb"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Qazax dilində «есімде» «xatırlayıram» deməkdir"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Ingilis**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Qazax dilində «есімде» «xatırlayıram» deməkdir"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Yapon**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Qazax dilində «есімде» «xatırlayıram» deməkdir"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Tarix",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "İnsanın kosmosa ilk uçuşu",
+     "lines": [
+      {
+       "label": "Tarix",
+       "text": "12 aprel 1961"
+      }
+     ],
+     "definition": "Yuri Qaqarin, “Vostok-1” gəmisi, Baykonurdan start."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Qazaxıstanın müstəqilliyi",
+     "lines": [
+      {
+       "label": "Tarix",
+       "text": "16 dekabr 1991"
+      }
+     ],
+     "definition": "Müstəqillik Günü, dövlət bayramı."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "İnsanın Aya ilk enişi",
+     "lines": [
+      {
+       "label": "Tarix",
+       "text": "20 iyul 1969"
+      }
+     ],
+     "definition": "Nil Armstronq və Bazz Oldrin, “Apollon-11”."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Kimya",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Su",
+     "lines": [
+      {
+       "label": "Düstur",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "İki hidrogen atomu və bir oksigen atomu."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Xörək duzu",
+     "lines": [
+      {
+       "label": "Düstur",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Natrium xlorid."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Dəmir",
+     "lines": [
+      {
+       "label": "Simvol",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Dövri cədvəldə 26 nömrəli element."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Riyaziyyat",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Dairənin sahəsi",
+     "lines": [
+      {
+       "label": "Düstur",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: radius"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Pifaqor teoremi",
+     "lines": [
+      {
+       "label": "Düstur",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: katetlər, c: hipotenuz"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Diskriminant",
+     "lines": [
+      {
+       "label": "Düstur",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "ax² + bx + c = 0 tənliyi üçün"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Proqramlaşdırma",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Repozitoriyanı kompüterə köçürmək"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Dəyişiklikləri layihə tarixçəsində saxlamaq"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Kommitləri serverə göndərmək"
+    }
+   ]
+  }
+ ]
+}

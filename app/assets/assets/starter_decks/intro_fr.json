@@ -1,0 +1,76 @@
+{
+ "deck": "Premiers pas",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Qu’est-ce que Yesimde",
+   "definition": "« Esimde » signifie « je me souviens » en kazakh. Ce sont des cartes avec **répétition espacée** : chaque carte revient juste au moment où vous alliez l’oublier. Mots, termes et formules restent ainsi longtemps en mémoire, et réviser ne prend que quelques minutes par jour.",
+   "examples": [
+    {
+     "text": "Lisez ce paquet dans l’ordre, comme un petit guide."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Comment les révisions sont planifiées",
+   "definition": "Derrière, il y a l’algorithme **FSRS**. Après chaque carte, vous indiquez avec quelle facilité vous vous en êtes souvenu. Une carte oubliée revient dans la même séance, une carte facile part des jours, des semaines ou des mois plus loin. Mieux vous retenez, moins vous révisez. Les nouvelles cartes arrivent petit à petit chaque jour."
+  },
+  {
+   "id": "intro-03",
+   "word": "Paquets et dossiers",
+   "definition": "Dans un paquet, les cartes se rangent dans des **dossiers de toute profondeur** : par exemple langue, niveau, thème. Vous pouvez étudier tout le paquet ou un seul dossier. Le paquet « Démo » montre à quoi cela ressemble : huit thèmes, chacun dans son dossier."
+  },
+  {
+   "id": "intro-04",
+   "word": "Ce qu’une carte peut contenir",
+   "definition": "En plus du terme et de la définition : jusqu’à **trois lignes étiquetées**, des exemples, **photos, vidéo et son**, des **formules** et des **trous** dans le texte. Vous choisissez ce qui va au recto et au verso."
+  },
+  {
+   "id": "intro-05",
+   "word": "Paquets prêts à l’emploi",
+   "definition": "Dans **Paquets de la communauté**, vous trouverez des paquets créés par d’autres. Les vôtres peuvent être **importés** depuis ZIP et Anki ou créés dans l’éditeur."
+  },
+  {
+   "id": "intro-06",
+   "word": "Pendant une séance",
+   "definition": "Répondez avec les boutons de note ou en **balayant** : « Je sais », « Plus tard », « Difficile ». Une réponse erronée peut être **annulée**. Les cartes difficiles reçoivent une **étoile**, et une faute de frappe se corrige sans quitter la séance."
+  },
+  {
+   "id": "intro-07",
+   "word": "Flammes et objectif du jour",
+   "definition": "Fixez un **objectif du jour** : combien de cartes faire par jour. Atteint, une **flamme** s’allume ; les jours d’affilée forment une série. « Statistiques » montre combien de cartes vous avez apprises, votre précision, une année d’activité et les révisions à venir."
+  },
+  {
+   "id": "intro-08",
+   "word": "Notifications",
+   "definition": "À l’heure choisie arrive un **mot difficile** : oublié plusieurs fois ou marqué d’une étoile. Répondez « Je m’en souviens » ou « Oublié » **directement depuis le volet de notifications**, sans ouvrir l’appli. Si l’objectif du jour n’est pas encore atteint, un rappel arrive aussi."
+  },
+  {
+   "id": "intro-09",
+   "word": "À votre goût",
+   "definition": "L’interface existe en **19 langues**. Deux styles, « Autocollant » et « Cahier », un thème clair et un **thème sombre**, et une couleur d’accent au choix. Si le mouvement à l’écran vous fatigue, activez « Moins d’animations »."
+  },
+  {
+   "id": "intro-10",
+   "word": "Vos données",
+   "definition": "Tout reste **sur votre téléphone**, et réviser ne demande pas d’internet. **Aucune analyse** : l’appli ne vous suit pas. Une **sauvegarde** réunit paquets, fichiers, progression et réglages dans un seul fichier, pour passer facilement à un nouveau téléphone.",
+   "examples": [
+    {
+     "text": "Vous avez tout lu ? Vous pouvez supprimer ce paquet."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "deck": "Демо: эмнелерди үйрөнсө болот",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Физика формулалары",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Ньютондун экинчи мыйзамы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: масса, a: ылдамдануу"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Масса жана энергия",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: масса, c: жарыктын ылдамдыгы"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Чынжыр бөлүгү үчүн Ом мыйзамы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: чыңалуу, R: каршылык"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Желектер",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Казакстан",
+     "lines": [
+      {
+       "label": "Борбору",
+       "text": "Астана"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Жапония",
+     "lines": [
+      {
+       "label": "Борбору",
+       "text": "Токио"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Бразилия",
+     "lines": [
+      {
+       "label": "Борбору",
+       "text": "Бразилиа"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Борборлор",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Франция",
+     "lines": [
+      {
+       "label": "Борбору",
+       "text": "Париж"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Канада",
+     "lines": [
+      {
+       "label": "Борбору",
+       "text": "Оттава"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Австралия",
+     "lines": [
+      {
+       "label": "Борбору",
+       "text": "Канберра"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Тилдер",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Казакча**"
+      },
+      {
+       "text": "Колдонмо ушул сөздүн урматына аталган"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казакча «есімде»: «эсимде» дегени"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Англисче**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казакча «есімде»: «эсимде» дегени"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Жапончо**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казакча «есімде»: «эсимде» дегени"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Тарых",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Адамдын космоско биринчи учуусу",
+     "lines": [
+      {
+       "label": "Датасы",
+       "text": "1961-жылдын 12-апрели"
+      }
+     ],
+     "definition": "Юрий Гагарин, «Восток-1» кемеси, Байконурдан учурулган."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Казакстандын көз карандысыздыгы",
+     "lines": [
+      {
+       "label": "Датасы",
+       "text": "1991-жылдын 16-декабры"
+      }
+     ],
+     "definition": "Көз карандысыздык күнү, мамлекеттик майрам."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Адамдын Айга биринчи конуусу",
+     "lines": [
+      {
+       "label": "Датасы",
+       "text": "1969-жылдын 20-июлу"
+      }
+     ],
+     "definition": "Нил Армстронг жана Базз Олдрин, «Аполлон-11»."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Химия",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Суу",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Суутектин эки атому жана кычкылтектин бир атому."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Аш тузу",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Натрий хлориди."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Темир",
+     "lines": [
+      {
+       "label": "Белгиси",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Менделеев таблицасындагы № 26 элемент."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Математика",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Тегеректин аянты",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: радиус"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Пифагор теоремасы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: катеттер, c: гипотенуза"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Дискриминант",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "ax² + bx + c = 0 теңдемеси үчүн"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Программалоо",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Репозиторийди компьютерге көчүрүү"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Өзгөртүүлөрдү долбоордун тарыхына сактоо"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Коммиттерди серверге жөнөтүү"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "deck": "Демо: що можна вчити",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Формули фізики",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Другий закон Ньютона",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: маса, a: прискорення"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Звʼязок маси та енергії",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: маса, c: швидкість світла"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Закон Ома для ділянки кола",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: напруга, R: опір"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Прапори",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Казахстан",
+     "lines": [
+      {
+       "label": "Столиця",
+       "text": "Астана"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Японія",
+     "lines": [
+      {
+       "label": "Столиця",
+       "text": "Токіо"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Бразилія",
+     "lines": [
+      {
+       "label": "Столиця",
+       "text": "Бразиліа"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Столиці",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Франція",
+     "lines": [
+      {
+       "label": "Столиця",
+       "text": "Париж"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Канада",
+     "lines": [
+      {
+       "label": "Столиця",
+       "text": "Оттава"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Австралія",
+     "lines": [
+      {
+       "label": "Столиця",
+       "text": "Канберра"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Мови",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Казахська**"
+      },
+      {
+       "text": "Застосунок названо на честь цього слова"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казахською «есімде» означає «я памʼятаю»"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Англійська**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казахською «есімде» означає «я памʼятаю»"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Японська**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Казахською «есімде» означає «я памʼятаю»"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Історія",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Перший політ людини в космос",
+     "lines": [
+      {
+       "label": "Дата",
+       "text": "12 квітня 1961 року"
+      }
+     ],
+     "definition": "Юрій Гагарін, корабель «Восток-1», старт із Байконура."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Незалежність Казахстану",
+     "lines": [
+      {
+       "label": "Дата",
+       "text": "16 грудня 1991 року"
+      }
+     ],
+     "definition": "День Незалежності, державне свято."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Перша висадка людини на Місяць",
+     "lines": [
+      {
+       "label": "Дата",
+       "text": "20 липня 1969 року"
+      }
+     ],
+     "definition": "Ніл Армстронг і Базз Олдрін, «Аполлон-11»."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Хімія",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Вода",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Два атоми Гідрогену й один атом Оксигену."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Кухонна сіль",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Натрій хлорид."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Залізо",
+     "lines": [
+      {
+       "label": "Символ",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Елемент № 26 періодичної системи."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Математика",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Площа круга",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: радіус"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Теорема Піфагора",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: катети, c: гіпотенуза"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Дискримінант",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "Для рівняння ax² + bx + c = 0"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Програмування",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Скопіювати репозиторій на компʼютер"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Зберегти зміни в історії проєкту"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Надіслати коміти на сервер"
+    }
+   ]
+  }
+ ]
+}

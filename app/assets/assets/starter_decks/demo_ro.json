@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: ce poți învăța",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Formule de fizică",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Legea a doua a lui Newton",
+     "lines": [
+      {
+       "label": "Formulă",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: masa, a: accelerația"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Masă și energie",
+     "lines": [
+      {
+       "label": "Formulă",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: masa, c: viteza luminii"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Legea lui Ohm",
+     "lines": [
+      {
+       "label": "Formulă",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: tensiunea, R: rezistența"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Steaguri",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Kazahstan",
+     "lines": [
+      {
+       "label": "Capitala",
+       "text": "Astana"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Japonia",
+     "lines": [
+      {
+       "label": "Capitala",
+       "text": "Tokyo"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Brazilia",
+     "lines": [
+      {
+       "label": "Capitala",
+       "text": "Brasília"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Capitale",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Franța",
+     "lines": [
+      {
+       "label": "Capitala",
+       "text": "Paris"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Canada",
+     "lines": [
+      {
+       "label": "Capitala",
+       "text": "Ottawa"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Australia",
+     "lines": [
+      {
+       "label": "Capitala",
+       "text": "Canberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Limbi",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Kazahă**"
+      },
+      {
+       "text": "Aplicația poartă numele acestui cuvânt"
+      }
+     ],
+     "examples": [
+      {
+       "text": "În kazahă, „есімде” înseamnă „îmi amintesc”"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Engleză**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "În kazahă, „есімде” înseamnă „îmi amintesc”"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Japoneză**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "În kazahă, „есімде” înseamnă „îmi amintesc”"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Istorie",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Primul zbor al omului în spațiu",
+     "lines": [
+      {
+       "label": "Data",
+       "text": "12 aprilie 1961"
+      }
+     ],
+     "definition": "Iuri Gagarin pe Vostok 1, lansat de la Baikonur."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Independența Kazahstanului",
+     "lines": [
+      {
+       "label": "Data",
+       "text": "16 decembrie 1991"
+      }
+     ],
+     "definition": "Ziua Independenței este sărbătoare națională."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Prima aselenizare cu oameni",
+     "lines": [
+      {
+       "label": "Data",
+       "text": "20 iulie 1969"
+      }
+     ],
+     "definition": "Neil Armstrong și Buzz Aldrin, Apollo 11."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Chimie",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Apă",
+     "lines": [
+      {
+       "label": "Formulă",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Doi atomi de hidrogen și un atom de oxigen."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Sare de bucătărie",
+     "lines": [
+      {
+       "label": "Formulă",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Clorură de sodiu."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Fier",
+     "lines": [
+      {
+       "label": "Simbol",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Elementul nr. 26 din tabelul periodic."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Matematică",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Aria cercului",
+     "lines": [
+      {
+       "label": "Formulă",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: raza"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Teorema lui Pitagora",
+     "lines": [
+      {
+       "label": "Formulă",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: catete, c: ipotenuza"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Discriminant",
+     "lines": [
+      {
+       "label": "Formulă",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "Pentru ecuația ax² + bx + c = 0"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Programare",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Copiază un depozit pe calculator"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Salvează modificările în istoricul proiectului"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Trimite commiturile pe server"
+    }
+   ]
+  }
+ ]
+}

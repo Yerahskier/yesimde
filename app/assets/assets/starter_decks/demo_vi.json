@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: bạn có thể học gì",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Công thức vật lý",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Định luật II Newton",
+     "lines": [
+      {
+       "label": "Công thức",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: khối lượng, a: gia tốc"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Khối lượng và năng lượng",
+     "lines": [
+      {
+       "label": "Công thức",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: khối lượng, c: tốc độ ánh sáng"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Định luật Ohm",
+     "lines": [
+      {
+       "label": "Công thức",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: hiệu điện thế, R: điện trở"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Quốc kỳ",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Kazakhstan",
+     "lines": [
+      {
+       "label": "Thủ đô",
+       "text": "Astana"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Nhật Bản",
+     "lines": [
+      {
+       "label": "Thủ đô",
+       "text": "Tokyo"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Brazil",
+     "lines": [
+      {
+       "label": "Thủ đô",
+       "text": "Brasília"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Thủ đô",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Pháp",
+     "lines": [
+      {
+       "label": "Thủ đô",
+       "text": "Paris"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Canada",
+     "lines": [
+      {
+       "label": "Thủ đô",
+       "text": "Ottawa"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Australia",
+     "lines": [
+      {
+       "label": "Thủ đô",
+       "text": "Canberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Ngôn ngữ",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Tiếng Kazakh**"
+      },
+      {
+       "text": "Ứng dụng được đặt theo tên từ này"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Trong tiếng Kazakh, «есімде» nghĩa là “tôi nhớ”"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Tiếng Anh**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Trong tiếng Kazakh, «есімде» nghĩa là “tôi nhớ”"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Tiếng Nhật**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Trong tiếng Kazakh, «есімде» nghĩa là “tôi nhớ”"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Lịch sử",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Chuyến bay đầu tiên của con người vào vũ trụ",
+     "lines": [
+      {
+       "label": "Ngày",
+       "text": "12 tháng 4 năm 1961"
+      }
+     ],
+     "definition": "Yuri Gagarin trên tàu Vostok 1, phóng từ Baikonur."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Kazakhstan độc lập",
+     "lines": [
+      {
+       "label": "Ngày",
+       "text": "16 tháng 12 năm 1991"
+      }
+     ],
+     "definition": "Ngày Độc lập là ngày lễ quốc gia."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Lần đầu con người đặt chân lên Mặt Trăng",
+     "lines": [
+      {
+       "label": "Ngày",
+       "text": "20 tháng 7 năm 1969"
+      }
+     ],
+     "definition": "Neil Armstrong và Buzz Aldrin, Apollo 11."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Hóa học",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Nước",
+     "lines": [
+      {
+       "label": "Công thức",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Hai nguyên tử hiđrô và một nguyên tử ôxi."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Muối ăn",
+     "lines": [
+      {
+       "label": "Công thức",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Natri clorua."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Sắt",
+     "lines": [
+      {
+       "label": "Ký hiệu",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Nguyên tố số 26 trong bảng tuần hoàn."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Toán học",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Diện tích hình tròn",
+     "lines": [
+      {
+       "label": "Công thức",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: bán kính"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Định lý Pythagoras",
+     "lines": [
+      {
+       "label": "Công thức",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: cạnh góc vuông, c: cạnh huyền"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Biệt thức",
+     "lines": [
+      {
+       "label": "Công thức",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "Cho phương trình ax² + bx + c = 0"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Lập trình",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Sao chép kho mã về máy tính"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Lưu thay đổi vào lịch sử dự án"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Gửi commit lên máy chủ"
+    }
+   ]
+  }
+ ]
+}

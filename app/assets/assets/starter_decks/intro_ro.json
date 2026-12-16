@@ -1,0 +1,76 @@
+{
+ "deck": "Primii pași",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Ce este Yesimde",
+   "definition": "„Esimde” înseamnă „îmi amintesc” în kazahă. Sunt cartonașe cu **repetiție spațiată**: fiecare cartonaș revine exact când ești pe cale să-l uiți. Așa cuvintele, termenii și formulele rămân mult timp în minte, iar repetarea durează câteva minute pe zi.",
+   "examples": [
+    {
+     "text": "Citește acest pachet în ordine, ca pe un ghid scurt."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Cum se stabilesc repetările",
+   "definition": "La bază stă algoritmul **FSRS**. După fiecare cartonaș notezi cât de ușor ți l-ai amintit. Un cartonaș uitat revine în aceeași sesiune, unul ușor se mută cu zile, săptămâni sau luni înainte. Cu cât îți amintești mai bine, cu atât repeți mai rar. Cartonașele noi vin câte puțin în fiecare zi."
+  },
+  {
+   "id": "intro-03",
+   "word": "Pachete și dosare",
+   "definition": "În interiorul unui pachet, cartonașele se așază în **dosare de orice adâncime**: de exemplu limbă, nivel, temă. Poți învăța tot pachetul sau un singur dosar. Pachetul „Demo” arată cum arată: opt teme, fiecare în dosarul său."
+  },
+  {
+   "id": "intro-04",
+   "word": "Ce poate avea un cartonaș",
+   "definition": "Pe lângă termen și definiție: până la **trei rânduri cu etichetă**, exemple, **fotografii, video și sunet**, **formule** și **spații libere** în text. Tu decizi ce apare pe față și ce pe verso."
+  },
+  {
+   "id": "intro-05",
+   "word": "Pachete gata făcute",
+   "definition": "În **Pachete ale comunității** găsești pachete făcute de alții. Pe ale tale le poți **importa** din ZIP și Anki sau crea în editor."
+  },
+  {
+   "id": "intro-06",
+   "word": "În timpul studiului",
+   "definition": "Răspunde cu butoanele de notare sau **glisând**: „Știu”, „Mai târziu”, „La dificile”. Un răspuns greșit poate fi **anulat**. Cartonașele grele primesc o **stea**, iar o greșeală de scriere se corectează fără să ieși din sesiune."
+  },
+  {
+   "id": "intro-07",
+   "word": "Flăcări și obiectivul zilei",
+   "definition": "Stabilește un **obiectiv al zilei**: câte cartonașe să parcurgi pe zi. Atins, se aprinde o **flacără**, iar zilele la rând formează o serie. „Statistici” arată câte cartonașe ai învățat, precizia răspunsurilor, un an de activitate și repetările care urmează."
+  },
+  {
+   "id": "intro-08",
+   "word": "Notificări",
+   "definition": "La ora aleasă vine un **cuvânt greu**: uitat de mai multe ori sau marcat cu stea. Răspunde „Îmi amintesc” sau „Am uitat” **direct din bara de notificări**, fără să deschizi aplicația. Dacă obiectivul zilei nu e încă atins, vine și o amintire."
+  },
+  {
+   "id": "intro-09",
+   "word": "Pe gustul tău",
+   "definition": "Interfața este în **19 limbi**. Sunt două stiluri, „Autocolant” și „Caiet”, o temă luminoasă și una **întunecată**, plus o culoare de accent la alegere. Dacă mișcarea pe ecran te obosește, activează „Mai puține animații”."
+  },
+  {
+   "id": "intro-10",
+   "word": "Datele tale",
+   "definition": "Totul rămâne **pe telefonul tău**, iar pentru studiu nu ai nevoie de internet. **Fără analiză**: aplicația nu te urmărește. O **copie de rezervă** păstrează pachetele, fișierele, progresul și setările într-un singur fișier, așa că mutarea pe un telefon nou e ușoară.",
+   "examples": [
+    {
+     "text": "Ai citit? Poți șterge acest pachet."
+    }
+   ]
+  }
+ ]
+}

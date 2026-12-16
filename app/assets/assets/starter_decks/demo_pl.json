@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: czego możesz się uczyć",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Wzory fizyczne",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Druga zasada dynamiki Newtona",
+     "lines": [
+      {
+       "label": "Wzór",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: masa, a: przyspieszenie"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Masa i energia",
+     "lines": [
+      {
+       "label": "Wzór",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: masa, c: prędkość światła"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Prawo Ohma",
+     "lines": [
+      {
+       "label": "Wzór",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: napięcie, R: opór"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Flagi",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Kazachstan",
+     "lines": [
+      {
+       "label": "Stolica",
+       "text": "Astana"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Japonia",
+     "lines": [
+      {
+       "label": "Stolica",
+       "text": "Tokio"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Brazylia",
+     "lines": [
+      {
+       "label": "Stolica",
+       "text": "Brasília"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Stolice",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Francja",
+     "lines": [
+      {
+       "label": "Stolica",
+       "text": "Paryż"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Kanada",
+     "lines": [
+      {
+       "label": "Stolica",
+       "text": "Ottawa"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Australia",
+     "lines": [
+      {
+       "label": "Stolica",
+       "text": "Canberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Języki",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Kazachski**"
+      },
+      {
+       "text": "Aplikacja wzięła nazwę od tego słowa"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Po kazachsku „есімде” znaczy „pamiętam”"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Angielski**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Po kazachsku „есімде” znaczy „pamiętam”"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Japoński**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Po kazachsku „есімде” znaczy „pamiętam”"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Historia",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Pierwszy lot człowieka w kosmos",
+     "lines": [
+      {
+       "label": "Data",
+       "text": "12 kwietnia 1961"
+      }
+     ],
+     "definition": "Jurij Gagarin w statku Wostok 1, start z Bajkonuru."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Niepodległość Kazachstanu",
+     "lines": [
+      {
+       "label": "Data",
+       "text": "16 grudnia 1991"
+      }
+     ],
+     "definition": "Dzień Niepodległości to święto państwowe."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Pierwsze lądowanie na Księżycu",
+     "lines": [
+      {
+       "label": "Data",
+       "text": "20 lipca 1969"
+      }
+     ],
+     "definition": "Neil Armstrong i Buzz Aldrin, Apollo 11."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Chemia",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Woda",
+     "lines": [
+      {
+       "label": "Wzór",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Dwa atomy wodoru i jeden atom tlenu."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Sól kuchenna",
+     "lines": [
+      {
+       "label": "Wzór",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Chlorek sodu."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Żelazo",
+     "lines": [
+      {
+       "label": "Symbol",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Pierwiastek nr 26 układu okresowego."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Matematyka",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Pole koła",
+     "lines": [
+      {
+       "label": "Wzór",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: promień"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Twierdzenie Pitagorasa",
+     "lines": [
+      {
+       "label": "Wzór",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: przyprostokątne, c: przeciwprostokątna"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Wyróżnik",
+     "lines": [
+      {
+       "label": "Wzór",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "Dla równania ax² + bx + c = 0"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Programowanie",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Skopiować repozytorium na komputer"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Zapisać zmiany w historii projektu"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Wysłać commity na serwer"
+    }
+   ]
+  }
+ ]
+}

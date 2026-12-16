@@ -1,0 +1,16 @@
+Speech in the built-in starter decks was synthesised with Piper
+(https://github.com/OHF-Voice/piper1-gpl) using these voices:
+
+- Kazakh: kk_KZ-issai-high, trained on the KazakhTTS dataset
+  (https://github.com/IS2AI/Kazakh_TTS) by the Institute of Smart Systems
+  and Artificial Intelligence (ISSAI), Nazarbayev University.
+  Dataset licence: Creative Commons Attribution 4.0 International
+  (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+- English: en_US-ljspeech-high, trained on the LJ Speech dataset
+  (https://keithito.com/LJ-Speech-Dataset/), public domain.
+
+Both voices were trained from scratch, not fine-tuned from another voice.
+The Russian versions of the decks have no speech.
+
+The audio files were generated from the app's own text; no recordings from
+the datasets are included.

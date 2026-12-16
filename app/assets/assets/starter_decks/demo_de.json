@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: Was du lernen kannst",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Physikformeln",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Zweites newtonsches Gesetz",
+     "lines": [
+      {
+       "label": "Formel",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: Masse, a: Beschleunigung"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Masse und Energie",
+     "lines": [
+      {
+       "label": "Formel",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: Masse, c: Lichtgeschwindigkeit"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Ohmsches Gesetz",
+     "lines": [
+      {
+       "label": "Formel",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: Spannung, R: Widerstand"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Flaggen",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Kasachstan",
+     "lines": [
+      {
+       "label": "Hauptstadt",
+       "text": "Astana"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Japan",
+     "lines": [
+      {
+       "label": "Hauptstadt",
+       "text": "Tokio"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Brasilien",
+     "lines": [
+      {
+       "label": "Hauptstadt",
+       "text": "Brasília"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Hauptstädte",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Frankreich",
+     "lines": [
+      {
+       "label": "Hauptstadt",
+       "text": "Paris"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Kanada",
+     "lines": [
+      {
+       "label": "Hauptstadt",
+       "text": "Ottawa"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Australien",
+     "lines": [
+      {
+       "label": "Hauptstadt",
+       "text": "Canberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Sprachen",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Kasachisch**"
+      },
+      {
+       "text": "Die App ist nach diesem Wort benannt"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Auf Kasachisch heißt „есімде“ „ich erinnere mich“"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Englisch**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Auf Kasachisch heißt „есімде“ „ich erinnere mich“"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Japanisch**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Auf Kasachisch heißt „есімде“ „ich erinnere mich“"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Geschichte",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Erster bemannter Raumflug",
+     "lines": [
+      {
+       "label": "Datum",
+       "text": "12. April 1961"
+      }
+     ],
+     "definition": "Juri Gagarin mit Wostok 1, Start in Baikonur."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Unabhängigkeit Kasachstans",
+     "lines": [
+      {
+       "label": "Datum",
+       "text": "16. Dezember 1991"
+      }
+     ],
+     "definition": "Der Unabhängigkeitstag ist ein Nationalfeiertag."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Erste Mondlandung",
+     "lines": [
+      {
+       "label": "Datum",
+       "text": "20. Juli 1969"
+      }
+     ],
+     "definition": "Neil Armstrong und Buzz Aldrin, Apollo 11."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Chemie",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Wasser",
+     "lines": [
+      {
+       "label": "Formel",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Zwei Wasserstoffatome und ein Sauerstoffatom."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Kochsalz",
+     "lines": [
+      {
+       "label": "Formel",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Natriumchlorid."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Eisen",
+     "lines": [
+      {
+       "label": "Symbol",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Element Nr. 26 im Periodensystem."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Mathematik",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Kreisfläche",
+     "lines": [
+      {
+       "label": "Formel",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: Radius"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Satz des Pythagoras",
+     "lines": [
+      {
+       "label": "Formel",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: Katheten, c: Hypotenuse"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Diskriminante",
+     "lines": [
+      {
+       "label": "Formel",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "Für die Gleichung ax² + bx + c = 0"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Programmieren",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Ein Repository auf den Computer kopieren"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Änderungen in der Projektgeschichte speichern"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Commits an den Server senden"
+    }
+   ]
+  }
+ ]
+}

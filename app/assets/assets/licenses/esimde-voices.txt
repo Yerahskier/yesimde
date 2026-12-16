@@ -1,0 +1,44 @@
+Speech in the built-in "Есімде" deck. The first card is a recording made by
+the app's author. The other words were synthesised from the app's own text;
+no recordings from the datasets below are included.
+
+Kokoro (https://huggingface.co/hexgrad/Kokoro-82M), model weights licensed
+under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+Voices: af_heart (English), em_alex (Spanish), ff_siwis (French), zm_yunjian
+(Chinese), pf_dora (Portuguese), hf_alpha (Hindi), jf_alpha (Japanese),
+if_sara (Italian).
+- ff_siwis was trained on the SIWIS French Speech Synthesis Database
+  (https://datashare.ed.ac.uk/handle/10283/2353), Creative Commons
+  Attribution 4.0 International (CC BY 4.0).
+
+Piper (https://github.com/OHF-Voice/piper1-gpl) voices from
+https://huggingface.co/rhasspy/piper-voices:
+- Icelandic: is_IS-bui-medium, trained on the Talrómur corpus
+  (http://hdl.handle.net/20.500.12537/104), CC BY 4.0.
+- Ukrainian: uk_UA-lada-x_low, trained on the Ukrainian TTS datasets
+  (https://github.com/egorsmkv/ukrainian-tts-datasets), Apache License 2.0.
+- Bengali: bn_BD-google-medium, trained on Google's Bengali TTS data
+  (http://www.openslr.org/37/), Creative Commons Attribution-ShareAlike 4.0
+  International (CC BY-SA 4.0), and CMU Indic (http://festvox.org/cmu_indic/).
+- Dutch: nl_BE-rdh-medium, dataset by r-dh
+  (https://github.com/r-dh/dutch-vl-tts), CC0 1.0.
+- Greek: el_GR-rapunzelina-medium, Greek Single Speaker Speech Dataset
+  (https://www.kaggle.com/datasets/bryanpark/greek-single-speaker-speech-dataset),
+  CC0.
+- Swedish: sv_SE-nst-medium, trained by KBLab (National Library of Sweden)
+  on the NST Swedish dataset (Språkbanken, National Library of Norway), CC0.
+- Norwegian: no_NO-nvcc-medium, Norwegian Voice Clone Corpus (Språkbanken,
+  National Library of Norway), CC0.
+- Nepali: ne_NP-google-x_low, trained on Google's Nepali TTS data
+  (http://www.openslr.org/43/), CC BY-SA 4.0.
+- Catalan: ca_ES-upc_pau-x_low, UPC Festcat TTS corpora
+  (https://collectivat.cat/asr#upc-festcat-tts-corpora), Creative Commons
+  Attribution-ShareAlike 3.0 Spain (CC BY-SA 3.0 ES).
+- Estonian: et_EE-news-medium, Speech Corpus of Estonian News Sentences
+  (University of Tartu), CC BY 4.0.
+- Latvian: lv_LV-aivars-medium by Raivis Dejus
+  (https://huggingface.co/RaivisDejus/Piper-lv_LV-Aivars-medium), CC0 1.0.
+- Marathi: mr_IN-google-medium, trained on Google's Marathi TTS data
+  (https://openslr.org/64/), CC BY-SA 4.0.
+
+Flags are drawn from flag-icons (MIT, see its licence entry).

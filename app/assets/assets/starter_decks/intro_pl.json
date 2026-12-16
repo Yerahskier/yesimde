@@ -1,0 +1,76 @@
+{
+ "deck": "Pierwsze kroki",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Czym jest Yesimde",
+   "definition": "„Esimde” po kazachsku znaczy „pamiętam”. To fiszki z **powtórkami rozłożonymi w czasie**: każda karta wraca wtedy, gdy zaraz byś ją zapomniał. Dzięki temu słowa, terminy i wzory zostają w pamięci na długo, a powtórki zajmują kilka minut dziennie.",
+   "examples": [
+    {
+     "text": "Przeczytaj tę talię po kolei, jak krótki przewodnik."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Jak ustalane są powtórki",
+   "definition": "Za tym stoi algorytm **FSRS**. Po każdej karcie oceniasz, jak łatwo ją sobie przypomniałeś. Zapomniana karta wraca w tej samej sesji, łatwa przesuwa się o dni, tygodnie lub miesiące. Im lepiej pamiętasz, tym rzadziej powtarzasz. Nowe karty przychodzą codziennie po trochu."
+  },
+  {
+   "id": "intro-03",
+   "word": "Talie i foldery",
+   "definition": "Wewnątrz talii karty układa się w **foldery o dowolnej głębokości**: na przykład język, poziom, temat. Możesz uczyć się całej talii albo jednego folderu. Jak to wygląda, pokazuje talia „Demo”: osiem tematów, każdy we własnym folderze."
+  },
+  {
+   "id": "intro-04",
+   "word": "Co może być na karcie",
+   "definition": "Oprócz terminu i definicji: do **trzech podpisanych wierszy**, przykłady, **zdjęcia, wideo i dźwięk**, **wzory** oraz **luki** w tekście. To ty decydujesz, co jest z przodu, a co z tyłu."
+  },
+  {
+   "id": "intro-05",
+   "word": "Gotowe talie",
+   "definition": "W **Talie społeczności** są talie od innych osób. Własne możesz **zaimportować** z ZIP i Anki albo stworzyć w edytorze."
+  },
+  {
+   "id": "intro-06",
+   "word": "Podczas nauki",
+   "definition": "Odpowiadaj przyciskami oceny albo **przesunięciem**: „Znam”, „Później”, „Do trudnych”. Błędną odpowiedź można **cofnąć**. Trudne karty dostają **gwiazdkę**, a literówkę poprawisz bez przerywania sesji."
+  },
+  {
+   "id": "intro-07",
+   "word": "Płomyki i cel dnia",
+   "definition": "Ustaw **cel dnia**: ile kart przerobić dziennie. Gdy go osiągniesz, zapala się **płomyk**, a kolejne dni składają się w serię. „Statystyki” pokazują, ile kart już umiesz, trafność odpowiedzi, aktywność z całego roku i nadchodzące powtórki."
+  },
+  {
+   "id": "intro-08",
+   "word": "Powiadomienia",
+   "definition": "O wybranej porze przychodzi jedno **trudne słowo**: zapomniane kilka razy lub oznaczone gwiazdką. Odpowiedz „Pamiętam” lub „Nie pamiętam” **prosto z paska powiadomień**, bez otwierania aplikacji. Jeśli cel dnia nie jest jeszcze osiągnięty, przyjdzie też przypomnienie."
+  },
+  {
+   "id": "intro-09",
+   "word": "Po swojemu",
+   "definition": "Interfejs jest w **19 językach**. Są dwa style, „Naklejka” i „Zeszyt”, motyw jasny i **ciemny**, a kolor akcentu wybierasz sam. Jeśli ruch na ekranie cię męczy, włącz „Mniej animacji”."
+  },
+  {
+   "id": "intro-10",
+   "word": "Twoje dane",
+   "definition": "Wszystko zostaje **na telefonie**, do nauki nie potrzeba internetu. **Bez analityki**: aplikacja cię nie śledzi. **Kopia zapasowa** zapisuje talie, pliki, postępy i ustawienia w jednym pliku, więc przejście na nowy telefon jest proste.",
+   "examples": [
+    {
+     "text": "Przeczytane? Tę talię możesz usunąć."
+    }
+   ]
+  }
+ ]
+}

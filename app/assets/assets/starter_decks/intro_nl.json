@@ -1,0 +1,76 @@
+{
+ "deck": "Eerste stappen",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Wat is Yesimde",
+   "definition": "“Esimde” betekent in het Kazachs “ik herinner me”. Dit zijn flashcards met **gespreide herhaling**: elke kaart komt terug net als je hem bijna vergeten bent. Zo blijven woorden, begrippen en formules lang hangen, en herhalen kost maar een paar minuten per dag.",
+   "examples": [
+    {
+     "text": "Lees deze set op volgorde, als een korte gids."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Hoe herhalingen worden gepland",
+   "definition": "Daarachter zit het algoritme **FSRS**. Na elke kaart geef je aan hoe makkelijk je hem herinnerde. Een vergeten kaart komt terug in dezelfde sessie, een makkelijke schuift dagen, weken of maanden op. Hoe beter je onthoudt, hoe minder vaak je herhaalt. Nieuwe kaarten komen elke dag in kleine porties."
+  },
+  {
+   "id": "intro-03",
+   "word": "Sets en mappen",
+   "definition": "Binnen een set staan kaarten in **mappen van elke diepte**: bijvoorbeeld taal, niveau, onderwerp. Je kunt de hele set leren of één map. De set “Demo” laat zien hoe dat eruitziet: acht onderwerpen, elk in een eigen map."
+  },
+  {
+   "id": "intro-04",
+   "word": "Wat er op een kaart kan",
+   "definition": "Naast term en definitie: tot **drie regels met label**, voorbeelden, **foto’s, video en geluid**, **formules** en **gaten** in de tekst. Jij bepaalt wat voor en wat achter staat."
+  },
+  {
+   "id": "intro-05",
+   "word": "Kant-en-klare sets",
+   "definition": "Bij **Communitysets** staan sets van anderen. Je eigen sets kun je **importeren** uit ZIP en Anki of maken in de editor."
+  },
+  {
+   "id": "intro-06",
+   "word": "Tijdens het leren",
+   "definition": "Antwoord met de beoordelingsknoppen of door te **vegen**: “Ken ik”, “Later”, “Naar moeilijk”. Een fout antwoord kun je **ongedaan maken**. Moeilijke kaarten krijgen een **ster**, en een typfout verbeter je zonder de sessie te verlaten."
+  },
+  {
+   "id": "intro-07",
+   "word": "Vlammetjes en dagdoel",
+   "definition": "Stel een **dagdoel** in: hoeveel kaarten per dag. Gehaald, dan gaat er een **vlammetje** aan; dagen op rij vormen een reeks. “Statistieken” toont hoeveel kaarten je kent, je nauwkeurigheid, een jaar activiteit en komende herhalingen."
+  },
+  {
+   "id": "intro-08",
+   "word": "Meldingen",
+   "definition": "Op het gekozen tijdstip komt één **moeilijk woord**: vaker vergeten of met een ster. Antwoord “Weet ik” of “Vergeten” **direct vanuit het meldingenpaneel**, zonder de app te openen. Is het dagdoel nog niet gehaald, dan komt er ook een herinnering."
+  },
+  {
+   "id": "intro-09",
+   "word": "Naar jouw smaak",
+   "definition": "De app is er in **19 talen**. Er zijn twee stijlen, “Sticker” en “Schrift”, een licht en een **donker thema**, en een accentkleur naar keuze. Word je moe van beweging op het scherm, zet dan “Minder animaties” aan."
+  },
+  {
+   "id": "intro-10",
+   "word": "Jouw gegevens",
+   "definition": "Alles blijft **op je telefoon**, en om te leren heb je geen internet nodig. **Geen analytics**: de app volgt je niet. Een **back-up** bewaart sets, bestanden, voortgang en instellingen in één bestand, zo verhuis je makkelijk naar een nieuwe telefoon.",
+   "examples": [
+    {
+     "text": "Klaar met lezen? Je kunt deze set verwijderen."
+    }
+   ]
+  }
+ ]
+}

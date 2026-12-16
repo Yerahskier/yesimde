@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: qué puedes aprender",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Fórmulas de física",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Segunda ley de Newton",
+     "lines": [
+      {
+       "label": "Fórmula",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: masa, a: aceleración"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Masa y energía",
+     "lines": [
+      {
+       "label": "Fórmula",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: masa, c: velocidad de la luz"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Ley de Ohm",
+     "lines": [
+      {
+       "label": "Fórmula",
+       "text": "$$I = \\frac{V}{R}$$"
+      }
+     ],
+     "definition": "V: tensión, R: resistencia"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Banderas",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Kazajistán",
+     "lines": [
+      {
+       "label": "Capital",
+       "text": "Astaná"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Japón",
+     "lines": [
+      {
+       "label": "Capital",
+       "text": "Tokio"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Brasil",
+     "lines": [
+      {
+       "label": "Capital",
+       "text": "Brasilia"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Capitales",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Francia",
+     "lines": [
+      {
+       "label": "Capital",
+       "text": "París"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Canadá",
+     "lines": [
+      {
+       "label": "Capital",
+       "text": "Ottawa"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Australia",
+     "lines": [
+      {
+       "label": "Capital",
+       "text": "Canberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Idiomas",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Kazajo**"
+      },
+      {
+       "text": "La aplicación lleva el nombre de esta palabra"
+      }
+     ],
+     "examples": [
+      {
+       "text": "En kazajo, «есімде» significa «me acuerdo»"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Inglés**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "En kazajo, «есімде» significa «me acuerdo»"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Japonés**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "En kazajo, «есімде» significa «me acuerdo»"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Historia",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Primer vuelo humano al espacio",
+     "lines": [
+      {
+       "label": "Fecha",
+       "text": "12 de abril de 1961"
+      }
+     ],
+     "definition": "Yuri Gagarin en la Vostok 1, lanzada desde Baikonur."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Independencia de Kazajistán",
+     "lines": [
+      {
+       "label": "Fecha",
+       "text": "16 de diciembre de 1991"
+      }
+     ],
+     "definition": "El Día de la Independencia es fiesta nacional."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Primera llegada a la Luna",
+     "lines": [
+      {
+       "label": "Fecha",
+       "text": "20 de julio de 1969"
+      }
+     ],
+     "definition": "Neil Armstrong y Buzz Aldrin, Apolo 11."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Química",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Agua",
+     "lines": [
+      {
+       "label": "Fórmula",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Dos átomos de hidrógeno y uno de oxígeno."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Sal de mesa",
+     "lines": [
+      {
+       "label": "Fórmula",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Cloruro de sodio."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Hierro",
+     "lines": [
+      {
+       "label": "Símbolo",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Elemento n.º 26 de la tabla periódica."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Matemáticas",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Área del círculo",
+     "lines": [
+      {
+       "label": "Fórmula",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: radio"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Teorema de Pitágoras",
+     "lines": [
+      {
+       "label": "Fórmula",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: catetos, c: hipotenusa"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Discriminante",
+     "lines": [
+      {
+       "label": "Fórmula",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "Para la ecuación ax² + bx + c = 0"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Programación",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Copiar un repositorio al ordenador"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Guardar cambios en el historial del proyecto"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Enviar commits al servidor"
+    }
+   ]
+  }
+ ]
+}

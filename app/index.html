@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    Веб-версия Yesimde живёт на yesimde.com/app/: сборка с
+    --base-href /app/ подставляет путь сюда.
+  -->
+  <base href="/app/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yesimde — карточки с интервальным повторением (FSRS): слова, термины, формулы. Бесплатно, данные хранятся в этом браузере.">
+  <meta name="theme-color" content="#AC211F">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Yesimde">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Yesimde</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #FFF3E2; }
+    /* Экран загрузки до первого кадра Flutter: значок и полоска в цветах
+       приложения, без сторонних скриптов и шрифтов. */
+    #loading {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 28px;
+      background: #FFF3E2; transition: opacity 0.25s ease-out;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #3A2A20;
+    }
+    #loading.done { opacity: 0; pointer-events: none; }
+    #loading img { width: 96px; height: 96px; border-radius: 22px; }
+    #loading .bar {
+      width: 140px; height: 4px; border-radius: 2px; overflow: hidden;
+      background: rgba(172, 33, 31, 0.18); position: relative;
+    }
+    #loading .bar::after {
+      content: ""; position: absolute; top: 0; bottom: 0; width: 40%;
+      border-radius: 2px; background: #AC211F;
+      animation: loading 1.1s ease-in-out infinite;
+    }
+    @keyframes loading { from { left: -40%; } to { left: 100%; } }
+    @media (prefers-reduced-motion: reduce) {
+      #loading .bar::after { animation: none; left: 30%; }
+    }
+    noscript div {
+      max-width: 420px; margin: 0 auto; padding: 48px 24px; line-height: 1.5;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #3A2A20;
+    }
+    @media (prefers-color-scheme: dark) {
+      html, body, #loading { background: #000000; }
+      #loading, noscript div { color: #F2E6DA; }
+    }
+  </style>
+  <script>
+    // Облачной копии в вебе нет, но плагин google_sign_in_web при запуске
+    // сам вставляет скрипт входа Google (accounts.google.com). Его не
+    // грузим. Единственные запросы на чужой домен (этап 47) — запасные
+    // шрифты (эмодзи, транскрипция, иероглифы и др.): движок сам берёт их с
+    // fonts.gstatic.com, когда на экране есть такой знак. Это описано в
+    // политике конфиденциальности.
+    (function () {
+      var head = document.head;
+      var append = head.appendChild;
+      head.appendChild = function (node) {
+        if (node && node.tagName === 'SCRIPT' &&
+            /^https:\/\/accounts\.google\.com\//.test(node.src || '')) {
+          return node;
+        }
+        return append.call(this, node);
+      };
+    })();
+  </script>
+</head>
+<body>
+  <noscript>
+    <div>
+      <p><b>Yesimde</b></p>
+      <p>Для работы нужен JavaScript. Включите его в настройках браузера.</p>
+      <p>JavaScript is required. Please enable it in your browser settings.</p>
+      <p>Жұмыс істеу үшін JavaScript қажет. Оны браузер баптауларында қосыңыз.</p>
+    </div>
+  </noscript>
+  <div id="loading" aria-busy="true" aria-label="Yesimde">
+    <img src="icons/Icon-192.png" alt="">
+    <div class="bar"></div>
+  </div>
+  <script>
+    // Первый кадр Flutter нарисован — экран загрузки гаснет и уходит.
+    window.addEventListener('flutter-first-frame', function () {
+      var loading = document.getElementById('loading');
+      if (!loading) return;
+      loading.classList.add('done');
+      setTimeout(function () { loading.remove(); }, 300);
+    });
+  </script>
+  <script src="flutter_bootstrap.js?v=a6f3778ea0" async></script>
+</body>
+</html>

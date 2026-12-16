@@ -1,0 +1,490 @@
+{
+ "deck": "Demo: nimalarni oʻrganish mumkin",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Fizika formulalari",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Nyutonning ikkinchi qonuni",
+     "lines": [
+      {
+       "label": "Formula",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: massa, a: tezlanish"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Massa va energiya",
+     "lines": [
+      {
+       "label": "Formula",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: massa, c: yorugʻlik tezligi"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Zanjir qismi uchun Om qonuni",
+     "lines": [
+      {
+       "label": "Formula",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: kuchlanish, R: qarshilik"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Bayroqlar",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Qozogʻiston",
+     "lines": [
+      {
+       "label": "Poytaxti",
+       "text": "Astana"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Yaponiya",
+     "lines": [
+      {
+       "label": "Poytaxti",
+       "text": "Tokio"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Braziliya",
+     "lines": [
+      {
+       "label": "Poytaxti",
+       "text": "Braziliya"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Poytaxtlar",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Fransiya",
+     "lines": [
+      {
+       "label": "Poytaxti",
+       "text": "Parij"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Kanada",
+     "lines": [
+      {
+       "label": "Poytaxti",
+       "text": "Ottava"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Avstraliya",
+     "lines": [
+      {
+       "label": "Poytaxti",
+       "text": "Kanberra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Tillar",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Qozoqcha**"
+      },
+      {
+       "text": "Ilova shu soʻz sharafiga nomlangan"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Qozoqchada «есімде» «eslayman» degani"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Inglizcha**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Qozoqchada «есімде» «eslayman» degani"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Yapon**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Qozoqchada «есімде» «eslayman» degani"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Tarix",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Insonning koinotga ilk parvozi",
+     "lines": [
+      {
+       "label": "Sana",
+       "text": "1961-yil 12-aprel"
+      }
+     ],
+     "definition": "Yuriy Gagarin, “Vostok-1” kemasi, Boyqoʻngʻirdan uchirilgan."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Qozogʻiston mustaqilligi",
+     "lines": [
+      {
+       "label": "Sana",
+       "text": "1991-yil 16-dekabr"
+      }
+     ],
+     "definition": "Mustaqillik kuni, davlat bayrami."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Insonning Oyga ilk qoʻnishi",
+     "lines": [
+      {
+       "label": "Sana",
+       "text": "1969-yil 20-iyul"
+      }
+     ],
+     "definition": "Nil Armstrong va Bazz Oldrin, “Apollon-11”."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Kimyo",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Suv",
+     "lines": [
+      {
+       "label": "Formula",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Ikki vodorod atomi va bitta kislorod atomi."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Osh tuzi",
+     "lines": [
+      {
+       "label": "Formula",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Natriy xlorid."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Temir",
+     "lines": [
+      {
+       "label": "Belgisi",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Davriy jadvaldagi 26-element."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Matematika",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Doira yuzi",
+     "lines": [
+      {
+       "label": "Formula",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: radius"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Pifagor teoremasi",
+     "lines": [
+      {
+       "label": "Formula",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: katetlar, c: gipotenuza"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Diskriminant",
+     "lines": [
+      {
+       "label": "Formula",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "ax² + bx + c = 0 tenglama uchun"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Dasturlash",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Repozitoriyni kompyuterga nusxalash"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Oʻzgarishlarni loyiha tarixiga saqlash"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Kommitlarni serverga yuborish"
+    }
+   ]
+  }
+ ]
+}

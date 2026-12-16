@@ -1,0 +1,76 @@
+{
+ "deck": "İlk adımlar",
+ "version": 2,
+ "layout": {
+  "front": [
+   "term"
+  ],
+  "back": [
+   "term",
+   "definition",
+   "examples"
+  ]
+ },
+ "cards": [
+  {
+   "id": "intro-01",
+   "word": "Yesimde nedir",
+   "definition": "“Esimde” Kazakçada “hatırlıyorum” demektir. Bunlar **aralıklı tekrar** kullanan kartlardır: her kart, onu unutmak üzereyken geri gelir. Böylece kelimeler, terimler ve formüller uzun süre akılda kalır, tekrar ise günde birkaç dakika sürer.",
+   "examples": [
+    {
+     "text": "Bu desteyi kısa bir rehber gibi sırayla okuyun."
+    }
+   ]
+  },
+  {
+   "id": "intro-02",
+   "word": "Tekrar zamanı nasıl belirlenir",
+   "definition": "Temelinde **FSRS** algoritması var. Her karttan sonra onu ne kadar kolay hatırladığınızı puanlarsınız. Unutulan kart aynı oturumda geri gelir, kolay olan günler, haftalar ya da aylar sonraya kayar. Ne kadar iyi hatırlarsanız o kadar seyrek tekrar edersiniz. Yeni kartlar her gün azar azar gelir."
+  },
+  {
+   "id": "intro-03",
+   "word": "Desteler ve klasörler",
+   "definition": "Bir destenin içinde kartlar **istediğiniz derinlikte klasörlere** ayrılır: örneğin dil, seviye, konu. Tüm desteyi ya da tek bir klasörü çalışabilirsiniz. Nasıl göründüğünü “Demo” destesi gösterir: sekiz konu, her biri kendi klasöründe."
+  },
+  {
+   "id": "intro-04",
+   "word": "Bir kartta neler olabilir",
+   "definition": "Terim ve tanımın yanında: **üç etiketli satıra** kadar, örnekler, **fotoğraf, video ve ses**, **formüller** ve metinde **boşluklar**. Ön ve arka yüzde ne olacağına siz karar verirsiniz."
+  },
+  {
+   "id": "intro-05",
+   "word": "Hazır desteler",
+   "definition": "**Topluluk desteleri** bölümünde başkalarının desteleri var. Kendi destelerinizi ZIP ve Anki’den **içe aktarabilir** ya da düzenleyicide oluşturabilirsiniz."
+  },
+  {
+   "id": "intro-06",
+   "word": "Çalışırken",
+   "definition": "Puan düğmeleriyle ya da **kaydırarak** cevap verin: “Biliyorum”, “Sonra”, “Zorlara”. Yanlış bir cevap **geri alınabilir**. Zor kartlara **yıldız** konur, bir yazım hatası ise oturumdan çıkmadan düzeltilir."
+  },
+  {
+   "id": "intro-07",
+   "word": "Alevler ve günlük hedef",
+   "definition": "Bir **günlük hedef** belirleyin: günde kaç kart çalışılacak. Tutturduğunuzda bir **alev** yanar, art arda günler bir seri oluşturur. “İstatistik” kaç kart öğrendiğinizi, doğruluk oranınızı, bir yıllık etkinliği ve yaklaşan tekrarları gösterir."
+  },
+  {
+   "id": "intro-08",
+   "word": "Bildirimler",
+   "definition": "Seçtiğiniz saatte bir **zor kelime** gelir: birkaç kez unutulmuş ya da yıldızlanmış. “Hatırlıyorum” veya “Unuttum” cevabını uygulamayı açmadan **doğrudan bildirim panelinden** verin. Günlük hedef henüz tamamlanmadıysa bir hatırlatma da gelir."
+  },
+  {
+   "id": "intro-09",
+   "word": "Size göre",
+   "definition": "Arayüz **19 dilde**. İki stil var, “Çıkartma” ve “Defter”, açık ve **koyu tema**, bir de istediğiniz vurgu rengi. Ekrandaki hareket sizi yoruyorsa “Daha az animasyon” seçeneğini açın."
+  },
+  {
+   "id": "intro-10",
+   "word": "Verileriniz",
+   "definition": "Her şey **telefonunuzda** kalır, çalışmak için internet gerekmez. **Analiz yok**: uygulama sizi izlemez. **Yedek**, desteleri, dosyaları, ilerlemeyi ve ayarları tek bir dosyada saklar, böylece yeni telefona geçmek kolaydır.",
+   "examples": [
+    {
+     "text": "Okudunuz mu? Bu desteyi silebilirsiniz."
+    }
+   ]
+  }
+ ]
+}

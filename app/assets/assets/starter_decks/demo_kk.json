@@ -1,0 +1,485 @@
+{
+ "deck": "Демо: нені үйренуге болады",
+ "version": 2,
+ "sections": [
+  {
+   "id": "demo-formulas",
+   "title": "Физика формулалары",
+   "cards": [
+    {
+     "id": "demo-phys-1",
+     "word": "Ньютонның екінші заңы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$F = ma$$"
+      }
+     ],
+     "definition": "m: масса, a: үдеу"
+    },
+    {
+     "id": "demo-phys-2",
+     "word": "Масса мен энергия байланысы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$E = mc^2$$"
+      }
+     ],
+     "definition": "m: масса, c: жарық жылдамдығы"
+    },
+    {
+     "id": "demo-phys-3",
+     "word": "Тізбек бөлігі үшін Ом заңы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$I = \\frac{U}{R}$$"
+      }
+     ],
+     "definition": "U: кернеу, R: кедергі"
+    }
+   ]
+  },
+  {
+   "id": "demo-flags",
+   "title": "Тулар",
+   "cards": [
+    {
+     "id": "demo-flag-kz",
+     "word": "Қазақстан",
+     "lines": [
+      {
+       "label": "Астанасы",
+       "text": "Астана"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-jp",
+     "word": "Жапония",
+     "lines": [
+      {
+       "label": "Астанасы",
+       "text": "Токио"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    },
+    {
+     "id": "demo-flag-br",
+     "word": "Бразилия",
+     "lines": [
+      {
+       "label": "Астанасы",
+       "text": "Бразилиа"
+      }
+     ],
+     "image": "images/flag-br.webp",
+     "layout": {
+      "front": [
+       "image"
+      ],
+      "back": [
+       "term",
+       "line1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-capitals",
+   "title": "Астаналар",
+   "cards": [
+    {
+     "id": "demo-cap-fr",
+     "word": "Франция",
+     "lines": [
+      {
+       "label": "Астанасы",
+       "text": "Париж"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-ca",
+     "word": "Канада",
+     "lines": [
+      {
+       "label": "Астанасы",
+       "text": "Оттава"
+      }
+     ]
+    },
+    {
+     "id": "demo-cap-au",
+     "word": "Аустралия",
+     "lines": [
+      {
+       "label": "Астанасы",
+       "text": "Канберра"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demo-languages",
+   "title": "Тілдер",
+   "cards": [
+    {
+     "id": "demo-lang-kk",
+     "word": "Есімде",
+     "definition": "Esimde",
+     "lines": [
+      {
+       "text": "**Қазақ тілі**"
+      },
+      {
+       "text": "Қосымша осы сөздің құрметіне аталған"
+      }
+     ],
+     "image": "images/flag-kz.webp",
+     "audio_word": "audio/esimde-kk.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.48,
+        "w": 0.8,
+        "h": 0.12
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.6,
+        "w": 0.8,
+        "h": 0.05
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.68,
+        "w": 0.84,
+        "h": 0.07
+       },
+       {
+        "block": "media1",
+        "x": 0.1,
+        "y": 0.79,
+        "w": 0.22,
+        "h": 0.15
+       },
+       {
+        "block": "line2",
+        "x": 0.36,
+        "y": 0.8,
+        "w": 0.56,
+        "h": 0.13
+       }
+      ]
+     },
+     "attachments": [
+      "images/logo.webp"
+     ]
+    },
+    {
+     "id": "demo-lang-en",
+     "word": "I remember",
+     "lines": [
+      {
+       "text": "**Ағылшын тілі**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Қазақша: «есімде»"
+      }
+     ],
+     "image": "images/flag-gb-us.webp",
+     "audio_word": "audio/esimde-en.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    },
+    {
+     "id": "demo-lang-ja",
+     "word": "覚えています",
+     "definition": "oboete imasu",
+     "lines": [
+      {
+       "text": "**Жапон тілі**"
+      }
+     ],
+     "examples": [
+      {
+       "text": "Қазақша: «есімде»"
+      }
+     ],
+     "image": "images/flag-jp.webp",
+     "audio_word": "audio/esimde-ja.ogg",
+     "layout": {
+      "front": [
+       "term",
+       "definition"
+      ],
+      "back": [
+       {
+        "block": "image",
+        "x": 0.27,
+        "y": 0.05,
+        "w": 0.46,
+        "h": 0.22
+       },
+       {
+        "block": "line1",
+        "x": 0.05,
+        "y": 0.31,
+        "w": 0.9,
+        "h": 0.14
+       },
+       {
+        "block": "term",
+        "x": 0.1,
+        "y": 0.5,
+        "w": 0.8,
+        "h": 0.13
+       },
+       {
+        "block": "definition",
+        "x": 0.1,
+        "y": 0.63,
+        "w": 0.8,
+        "h": 0.06
+       },
+       {
+        "block": "examples",
+        "x": 0.08,
+        "y": 0.8,
+        "w": 0.84,
+        "h": 0.12
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "demo-history",
+   "title": "Тарих",
+   "cards": [
+    {
+     "id": "demo-hist-1",
+     "word": "Адамның ғарышқа алғашқы ұшуы",
+     "lines": [
+      {
+       "label": "Күні",
+       "text": "1961 жылғы 12 сәуір"
+      }
+     ],
+     "definition": "Юрий Гагарин, «Восток-1» кемесі, Байқоңырдан ұшырылды."
+    },
+    {
+     "id": "demo-hist-2",
+     "word": "Қазақстанның тәуелсіздігі",
+     "lines": [
+      {
+       "label": "Күні",
+       "text": "1991 жылғы 16 желтоқсан"
+      }
+     ],
+     "definition": "Тәуелсіздік күні, ұлттық мереке."
+    },
+    {
+     "id": "demo-hist-3",
+     "word": "Адамның Айға алғаш қонуы",
+     "lines": [
+      {
+       "label": "Күні",
+       "text": "1969 жылғы 20 шілде"
+      }
+     ],
+     "definition": "Нил Армстронг пен Базз Олдрин, «Аполлон-11»."
+    }
+   ]
+  },
+  {
+   "id": "demo-chemistry",
+   "title": "Химия",
+   "cards": [
+    {
+     "id": "demo-chem-1",
+     "word": "Су",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$\\mathrm{H_2O}$$"
+      }
+     ],
+     "definition": "Сутектің екі атомы және оттектің бір атомы."
+    },
+    {
+     "id": "demo-chem-2",
+     "word": "Ас тұзы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$\\mathrm{NaCl}$$"
+      }
+     ],
+     "definition": "Натрий хлориді."
+    },
+    {
+     "id": "demo-chem-3",
+     "word": "Темір",
+     "lines": [
+      {
+       "label": "Таңбасы",
+       "text": "Fe"
+      }
+     ],
+     "definition": "Менделеев кестесіндегі № 26 элемент."
+    }
+   ]
+  },
+  {
+   "id": "demo-math",
+   "title": "Математика",
+   "cards": [
+    {
+     "id": "demo-math-1",
+     "word": "Шеңбердің ауданы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$S = \\pi r^2$$"
+      }
+     ],
+     "definition": "r: радиус"
+    },
+    {
+     "id": "demo-math-2",
+     "word": "Пифагор теоремасы",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$a^2 + b^2 = c^2$$"
+      }
+     ],
+     "definition": "a, b: катеттер, c: гипотенуза"
+    },
+    {
+     "id": "demo-math-3",
+     "word": "Дискриминант",
+     "lines": [
+      {
+       "label": "Формула",
+       "text": "$$D = b^2 - 4ac$$"
+      }
+     ],
+     "definition": "ax² + bx + c = 0 теңдеуі үшін"
+    }
+   ]
+  },
+  {
+   "id": "demo-code",
+   "title": "Бағдарламалау",
+   "cards": [
+    {
+     "id": "demo-code-1",
+     "word": "git clone",
+     "definition": "Репозиторийді компьютерге көшіру"
+    },
+    {
+     "id": "demo-code-2",
+     "word": "git commit",
+     "definition": "Өзгерістерді жоба тарихына сақтау"
+    },
+    {
+     "id": "demo-code-3",
+     "word": "git push",
+     "definition": "Коммиттерді серверге жіберу"
+    }
+   ]
+  }
+ ]
+}
