@@ -60,25 +60,6 @@
       #loading, noscript div { color: #F2E6DA; }
     }
   </style>
-  <script>
-    // Облачной копии в вебе нет, но плагин google_sign_in_web при запуске
-    // сам вставляет скрипт входа Google (accounts.google.com). Его не
-    // грузим. Единственные запросы на чужой домен (этап 47) — запасные
-    // шрифты (эмодзи, транскрипция, иероглифы и др.): движок сам берёт их с
-    // fonts.gstatic.com, когда на экране есть такой знак. Это описано в
-    // политике конфиденциальности.
-    (function () {
-      var head = document.head;
-      var append = head.appendChild;
-      head.appendChild = function (node) {
-        if (node && node.tagName === 'SCRIPT' &&
-            /^https:\/\/accounts\.google\.com\//.test(node.src || '')) {
-          return node;
-        }
-        return append.call(this, node);
-      };
-    })();
-  </script>
 </head>
 <body>
   <noscript>
@@ -102,6 +83,6 @@
       setTimeout(function () { loading.remove(); }, 300);
     });
   </script>
-  <script src="flutter_bootstrap.js?v=a6f3778ea0" async></script>
+  <script src="flutter_bootstrap.js?v=c63a2957b9" async></script>
 </body>
 </html>
