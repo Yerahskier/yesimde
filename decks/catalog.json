@@ -1,44 +1,48 @@
 {
   "format": 1,
-  "updated": "2026-11-10",
+  "updated": "2026-12-23",
   "decks": [
     {
       "id": "english_b2_everyday",
       "title": "English B2: Everyday Vocabulary",
       "language": "en",
+      "languages": [
+        "ru",
+        "kk"
+      ],
       "areas": [
         "languages"
       ],
-      "cards": 194,
-      "size": 17321106,
-      "description": "194 everyday English words at B2 level: feelings, health, clothes, travel, weather and adverbs. Russian and Kazakh translations, definitions, examples, pictures and audio.",
+      "cards": 361,
+      "size": 8598600,
+      "description": "361 everyday English words at A2–B2 level: travel, weather, health, clothes, feelings, work, media, law and useful adverbs. Russian and Kazakh translations, definitions, examples, pictures and audio.",
       "file": "english_b2_everyday.zip",
-      "sha256": "36b54fe4d5db7bc9a940400017aee2e1a71dc3e14e92a5a71650e586d02f0577",
-      "version": 1,
+      "sha256": "cec043326b30882fe90ee0b0d8165726e0ed52af9665b787d019c43c9a12b3ae",
+      "version": 3,
       "samples": [
         {
-          "word": "cough",
+          "word": "rainfall",
           "translations": {
-            "ru": "кашель",
-            "kk": "жөтел"
+            "ru": "количество осадков",
+            "kk": "жауын-шашын мөлшері"
           },
-          "definition": "a sudden noisy push of air out of your throat, often when you are ill"
+          "definition": "the amount of rain that falls in a place during a period of time"
         },
         {
-          "word": "get undressed",
+          "word": "necklace",
           "translations": {
-            "ru": "раздеваться",
-            "kk": "шешіну"
+            "ru": "ожерелье, колье",
+            "kk": "алқа, моншақ"
           },
-          "definition": "to take your clothes off"
+          "definition": "a piece of jewellery that you wear around your neck"
         },
         {
-          "word": "bright",
+          "word": "weapon",
           "translations": {
-            "ru": "ясный, светлый",
-            "kk": "жарық"
+            "ru": "оружие",
+            "kk": "қару"
           },
-          "definition": "full of light and sunshine"
+          "definition": "an object such as a knife or gun that is used to hurt people"
         }
       ]
     },

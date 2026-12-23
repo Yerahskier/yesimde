@@ -1,0 +1,18 @@
+The "English B2: Everyday Vocabulary" deck from yesimde.com.
+
+Word list. Most of the words were selected from The CEFR-J Wordlist
+Version 1.6. Compiled by Yukio Tono, Tokyo University of Foreign Studies.
+Retrieved from http://www.cefr-j.org/download.html on 23/12/2026.
+Words outside that list were checked against Open English WordNet, 2026
+edition (https://github.com/globalwordnet/english-wordnet), Creative Commons
+Attribution 4.0 International (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/), which is derived from
+Princeton WordNet (https://wordnet.princeton.edu/). No definitions or
+examples were taken from either source.
+
+Audio. Synthesised from the deck's own text with Kokoro-82M
+(https://huggingface.co/hexgrad/Kokoro-82M), voices af_heart and af_nicole.
+Model weights are licensed under the Apache License 2.0
+(https://www.apache.org/licenses/LICENSE-2.0).
+
+Pictures. Drawn for this app.
